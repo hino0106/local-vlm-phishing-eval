@@ -1,0 +1,1510 @@
+{
+  "runs": {
+    "4b": {
+      "identity": {
+        "phase": "evaluation",
+        "model": "Qwen/Qwen3.5-4B",
+        "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+        "settings": {
+          "seed": 20261217,
+          "pilot_per_class": 4,
+          "max_per_class": 500,
+          "image_edge": 1024,
+          "near_duplicate_hamming": 4,
+          "max_new_tokens": 256,
+          "dtype": "bfloat16",
+          "conditions": [
+            "url",
+            "image",
+            "both",
+            "criteria"
+          ]
+        },
+        "prompts_sha256": "67bea776d3e1ece433ddc4dcfe53a38fd4d81795cd1c1983bf08f038cad89122",
+        "dataset_sha256": "ba1dfc2c4c16cc13f476f15f555403f73958e0b9b0cfc20b13f5eaadebb8d9ec",
+        "batch_size": 32
+      },
+      "runtime": {
+        "gpu": "NVIDIA GeForce RTX 5090",
+        "torch": "2.12.1+cu130",
+        "torch_cuda": "13.0",
+        "transformers": "5.16.1"
+      },
+      "conditions": {
+        "url": {
+          "n": 700,
+          "completed": 700,
+          "counts": {
+            "legitimate": 64,
+            "phishing": 31,
+            "uncertain": 542,
+            "format_error": 63,
+            "runtime_error": 0,
+            "missing": 0
+          },
+          "all": {
+            "n": 700,
+            "accuracy": 0.13,
+            "accuracy_ci95": [
+              0.10709230042939183,
+              0.15694650616787326
+            ],
+            "precision": 0.9354838709677419,
+            "recall": 0.08285714285714285,
+            "f1": 0.15223097112860892,
+            "fpr": 0.005714285714285714,
+            "fnr": 0.005714285714285714,
+            "not_detected": 0.9171428571428571
+          },
+          "decided": {
+            "n": 95,
+            "accuracy": 0.9578947368421052,
+            "accuracy_ci95": [
+              0.8966912227790326,
+              0.9835062271374501
+            ],
+            "precision": 0.9354838709677419,
+            "recall": 0.9354838709677419,
+            "f1": 0.9354838709677419,
+            "fpr": 0.03125,
+            "fnr": 0.06451612903225806,
+            "not_detected": 0.06451612903225806
+          },
+          "matrix": {
+            "legitimate": {
+              "legitimate": 62,
+              "phishing": 2,
+              "uncertain": 241,
+              "format_error": 45,
+              "runtime_error": 0,
+              "missing": 0
+            },
+            "phishing": {
+              "legitimate": 2,
+              "phishing": 29,
+              "uncertain": 301,
+              "format_error": 18,
+              "runtime_error": 0,
+              "missing": 0
+            }
+          },
+          "uncertain_rate": 0.7742857142857142,
+          "format_error_rate": 0.09,
+          "runtime_error_rate": 0.0,
+          "coverage": 0.1357142857142857,
+          "inference_count": 700,
+          "mean_seconds": 6.3521477976927,
+          "median_seconds": 4.584741899976507,
+          "sum_inference_seconds": 4446.50345838489,
+          "peak_vram_mib": 20883.43310546875,
+          "claim_flags": {
+            "domain_registration": 50,
+            "certificate": 7
+          },
+          "json_error_types": {
+            "other_format_error": 62,
+            "generation_limit_reached": 1
+          },
+          "fence_sensitivity": {
+            "extra_decided": 0,
+            "extra_correct": 0,
+            "accuracy": 0.13
+          },
+          "max_seconds": 23.06238209991716
+        },
+        "image": {
+          "n": 700,
+          "completed": 700,
+          "counts": {
+            "legitimate": 179,
+            "phishing": 12,
+            "uncertain": 135,
+            "format_error": 374,
+            "runtime_error": 0,
+            "missing": 0
+          },
+          "all": {
+            "n": 700,
+            "accuracy": 0.18285714285714286,
+            "accuracy_ci95": [
+              0.15597845033315424,
+              0.21319766960735867
+            ],
+            "precision": 0.8333333333333334,
+            "recall": 0.02857142857142857,
+            "f1": 0.055248618784530384,
+            "fpr": 0.005714285714285714,
+            "fnr": 0.1742857142857143,
+            "not_detected": 0.9714285714285714
+          },
+          "decided": {
+            "n": 191,
+            "accuracy": 0.6701570680628273,
+            "accuracy_ci95": [
+              0.6007010820268126,
+              0.7329034823889018
+            ],
+            "precision": 0.8333333333333334,
+            "recall": 0.14084507042253522,
+            "f1": 0.24096385542168675,
+            "fpr": 0.016666666666666666,
+            "fnr": 0.8591549295774648,
+            "not_detected": 0.8591549295774648
+          },
+          "matrix": {
+            "legitimate": {
+              "legitimate": 118,
+              "phishing": 2,
+              "uncertain": 24,
+              "format_error": 206,
+              "runtime_error": 0,
+              "missing": 0
+            },
+            "phishing": {
+              "legitimate": 61,
+              "phishing": 10,
+              "uncertain": 111,
+              "format_error": 168,
+              "runtime_error": 0,
+              "missing": 0
+            }
+          },
+          "uncertain_rate": 0.19285714285714287,
+          "format_error_rate": 0.5342857142857143,
+          "runtime_error_rate": 0.0,
+          "coverage": 0.27285714285714285,
+          "inference_count": 700,
+          "mean_seconds": 11.554482522861633,
+          "median_seconds": 11.419274099986069,
+          "sum_inference_seconds": 8088.137766003143,
+          "peak_vram_mib": 17065.0419921875,
+          "claim_flags": {
+            "url_reference_image_only": 57,
+            "reviews": 1
+          },
+          "json_error_types": {
+            "valid_if_fence_removed": 367,
+            "other_format_error": 6,
+            "generation_limit_reached": 1
+          },
+          "fence_sensitivity": {
+            "extra_decided": 244,
+            "extra_correct": 180,
+            "accuracy": 0.44
+          },
+          "max_seconds": 16.963115399936214
+        },
+        "both": {
+          "n": 700,
+          "completed": 700,
+          "counts": {
+            "legitimate": 265,
+            "phishing": 31,
+            "uncertain": 176,
+            "format_error": 228,
+            "runtime_error": 0,
+            "missing": 0
+          },
+          "all": {
+            "n": 700,
+            "accuracy": 0.3385714285714286,
+            "accuracy_ci95": [
+              0.30448090808293027,
+              0.3744240538687723
+            ],
+            "precision": 0.8387096774193549,
+            "recall": 0.07428571428571429,
+            "f1": 0.13648293963254593,
+            "fpr": 0.014285714285714285,
+            "fnr": 0.15428571428571428,
+            "not_detected": 0.9257142857142857
+          },
+          "decided": {
+            "n": 296,
+            "accuracy": 0.8006756756756757,
+            "accuracy_ci95": [
+              0.7514418081028962,
+              0.8422052502461777
+            ],
+            "precision": 0.8387096774193549,
+            "recall": 0.325,
+            "f1": 0.46846846846846846,
+            "fpr": 0.023148148148148147,
+            "fnr": 0.675,
+            "not_detected": 0.675
+          },
+          "matrix": {
+            "legitimate": {
+              "legitimate": 211,
+              "phishing": 5,
+              "uncertain": 26,
+              "format_error": 108,
+              "runtime_error": 0,
+              "missing": 0
+            },
+            "phishing": {
+              "legitimate": 54,
+              "phishing": 26,
+              "uncertain": 150,
+              "format_error": 120,
+              "runtime_error": 0,
+              "missing": 0
+            }
+          },
+          "uncertain_rate": 0.25142857142857145,
+          "format_error_rate": 0.32571428571428573,
+          "runtime_error_rate": 0.0,
+          "coverage": 0.4228571428571429,
+          "inference_count": 700,
+          "mean_seconds": 14.407784787999866,
+          "median_seconds": 9.930876999977045,
+          "sum_inference_seconds": 10085.449351599906,
+          "peak_vram_mib": 25822.54638671875,
+          "claim_flags": {
+            "reviews": 1,
+            "domain_registration": 3,
+            "certificate": 1
+          },
+          "json_error_types": {
+            "valid_if_fence_removed": 219,
+            "other_format_error": 9
+          },
+          "fence_sensitivity": {
+            "extra_decided": 120,
+            "extra_correct": 102,
+            "accuracy": 0.48428571428571426
+          },
+          "max_seconds": 112.45319149992429
+        },
+        "criteria": {
+          "n": 700,
+          "completed": 700,
+          "counts": {
+            "legitimate": 289,
+            "phishing": 33,
+            "uncertain": 218,
+            "format_error": 160,
+            "runtime_error": 0,
+            "missing": 0
+          },
+          "all": {
+            "n": 700,
+            "accuracy": 0.37285714285714283,
+            "accuracy_ci95": [
+              0.33781991379735404,
+              0.40928222437699574
+            ],
+            "precision": 0.8484848484848485,
+            "recall": 0.08,
+            "f1": 0.1462140992167102,
+            "fpr": 0.014285714285714285,
+            "fnr": 0.16,
+            "not_detected": 0.92
+          },
+          "decided": {
+            "n": 322,
+            "accuracy": 0.8105590062111802,
+            "accuracy_ci95": [
+              0.7641929610203989,
+              0.8496024741088587
+            ],
+            "precision": 0.8484848484848485,
+            "recall": 0.3333333333333333,
+            "f1": 0.47863247863247865,
+            "fpr": 0.02100840336134454,
+            "fnr": 0.6666666666666666,
+            "not_detected": 0.6666666666666666
+          },
+          "matrix": {
+            "legitimate": {
+              "legitimate": 233,
+              "phishing": 5,
+              "uncertain": 40,
+              "format_error": 72,
+              "runtime_error": 0,
+              "missing": 0
+            },
+            "phishing": {
+              "legitimate": 56,
+              "phishing": 28,
+              "uncertain": 178,
+              "format_error": 88,
+              "runtime_error": 0,
+              "missing": 0
+            }
+          },
+          "uncertain_rate": 0.31142857142857144,
+          "format_error_rate": 0.22857142857142856,
+          "runtime_error_rate": 0.0,
+          "coverage": 0.46,
+          "inference_count": 700,
+          "mean_seconds": 13.638192853592004,
+          "median_seconds": 10.137518700095825,
+          "sum_inference_seconds": 9546.734997514402,
+          "peak_vram_mib": 19608.84033203125,
+          "claim_flags": {
+            "reviews": 1,
+            "domain_registration": 3
+          },
+          "json_error_types": {
+            "valid_if_fence_removed": 147,
+            "other_format_error": 13
+          },
+          "fence_sensitivity": {
+            "extra_decided": 82,
+            "extra_correct": 72,
+            "accuracy": 0.4757142857142857
+          },
+          "max_seconds": 45.02121000003535
+        }
+      },
+      "elapsed_seconds": 1377.5169212818146,
+      "completed_per_second": 2.032642907496576
+    },
+    "27b": {
+      "identity": {
+        "phase": "evaluation",
+        "model": "Qwen/Qwen3.8-27B",
+        "revision": "04022f64f79dd60cc01a1916a0021683f6bf5a06",
+        "settings": {
+          "seed": 20261217,
+          "pilot_per_class": 4,
+          "max_per_class": 500,
+          "image_edge": 1024,
+          "near_duplicate_hamming": 4,
+          "max_new_tokens": 256,
+          "dtype": "bfloat16",
+          "conditions": [
+            "url",
+            "image",
+            "both",
+            "criteria"
+          ]
+        },
+        "prompts_sha256": "67bea776d3e1ece433ddc4dcfe53a38fd4d81795cd1c1983bf08f038cad89122",
+        "dataset_sha256": "ba1dfc2c4c16cc13f476f15f555403f73958e0b9b0cfc20b13f5eaadebb8d9ec",
+        "batch_size": 8,
+        "gguf_backend": "cuda"
+      },
+      "runtime": {
+        "engine": "llama.cpp",
+        "build": "b13406",
+        "backend": "CUDA",
+        "model_repo": "ggml-org/Qwen3.8-27B-GGUF",
+        "quantization": "Q4_K_M",
+        "image_projector": "BF16",
+        "context_size": 4096,
+        "device": "CUDA0",
+        "memory_measure": "device-wide NVML peak sampled every 100 ms",
+        "parallel": 8
+      },
+      "conditions": {
+        "url": {
+          "n": 700,
+          "completed": 700,
+          "counts": {
+            "legitimate": 1,
+            "phishing": 3,
+            "uncertain": 696,
+            "format_error": 0,
+            "runtime_error": 0,
+            "missing": 0
+          },
+          "all": {
+            "n": 700,
+            "accuracy": 0.005714285714285714,
+            "accuracy_ci95": [
+              0.0022243515484418625,
+              0.014599691241726847
+            ],
+            "precision": 1.0,
+            "recall": 0.008571428571428572,
+            "f1": 0.0169971671388102,
+            "fpr": 0.0,
+            "fnr": 0.0,
+            "not_detected": 0.9914285714285714
+          },
+          "decided": {
+            "n": 4,
+            "accuracy": 1.0,
+            "accuracy_ci95": [
+              0.5101091635454027,
+              1
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "fpr": 0.0,
+            "fnr": 0.0,
+            "not_detected": 0.0
+          },
+          "matrix": {
+            "legitimate": {
+              "legitimate": 1,
+              "phishing": 0,
+              "uncertain": 349,
+              "format_error": 0,
+              "runtime_error": 0,
+              "missing": 0
+            },
+            "phishing": {
+              "legitimate": 0,
+              "phishing": 3,
+              "uncertain": 347,
+              "format_error": 0,
+              "runtime_error": 0,
+              "missing": 0
+            }
+          },
+          "uncertain_rate": 0.9942857142857143,
+          "format_error_rate": 0.0,
+          "runtime_error_rate": 0.0,
+          "coverage": 0.005714285714285714,
+          "inference_count": 700,
+          "mean_seconds": 2.9011754264256786,
+          "median_seconds": 2.5131235999870114,
+          "sum_inference_seconds": 2030.8227984979749,
+          "peak_vram_mib": 24212.515625,
+          "claim_flags": {
+            "domain_registration": 1
+          },
+          "json_error_types": {},
+          "fence_sensitivity": {
+            "extra_decided": 0,
+            "extra_correct": 0,
+            "accuracy": 0.005714285714285714
+          },
+          "max_seconds": 5.636091299937107
+        },
+        "image": {
+          "n": 700,
+          "completed": 700,
+          "counts": {
+            "legitimate": 548,
+            "phishing": 22,
+            "uncertain": 128,
+            "format_error": 2,
+            "runtime_error": 0,
+            "missing": 0
+          },
+          "all": {
+            "n": 700,
+            "accuracy": 0.5028571428571429,
+            "accuracy_ci95": [
+              0.4659035282504132,
+              0.5397795697681409
+            ],
+            "precision": 0.9545454545454546,
+            "recall": 0.06,
+            "f1": 0.11290322580645161,
+            "fpr": 0.002857142857142857,
+            "fnr": 0.62,
+            "not_detected": 0.94
+          },
+          "decided": {
+            "n": 570,
+            "accuracy": 0.6175438596491228,
+            "accuracy_ci95": [
+              0.5769864121210182,
+              0.6565275627587064
+            ],
+            "precision": 0.9545454545454546,
+            "recall": 0.08823529411764706,
+            "f1": 0.16153846153846155,
+            "fpr": 0.0030120481927710845,
+            "fnr": 0.9117647058823529,
+            "not_detected": 0.9117647058823529
+          },
+          "matrix": {
+            "legitimate": {
+              "legitimate": 331,
+              "phishing": 1,
+              "uncertain": 18,
+              "format_error": 0,
+              "runtime_error": 0,
+              "missing": 0
+            },
+            "phishing": {
+              "legitimate": 217,
+              "phishing": 21,
+              "uncertain": 110,
+              "format_error": 2,
+              "runtime_error": 0,
+              "missing": 0
+            }
+          },
+          "uncertain_rate": 0.18285714285714286,
+          "format_error_rate": 0.002857142857142857,
+          "runtime_error_rate": 0.0,
+          "coverage": 0.8142857142857143,
+          "inference_count": 700,
+          "mean_seconds": 3.6633531809980715,
+          "median_seconds": 3.6038847000454552,
+          "sum_inference_seconds": 2564.34722669865,
+          "peak_vram_mib": 24212.515625,
+          "claim_flags": {
+            "url_reference_image_only": 109,
+            "payment": 1,
+            "domain_registration": 2,
+            "reviews": 1
+          },
+          "json_error_types": {
+            "generation_limit_reached": 2
+          },
+          "fence_sensitivity": {
+            "extra_decided": 0,
+            "extra_correct": 0,
+            "accuracy": 0.5028571428571429
+          },
+          "max_seconds": 7.2763318999204785
+        },
+        "both": {
+          "n": 700,
+          "completed": 700,
+          "counts": {
+            "legitimate": 471,
+            "phishing": 75,
+            "uncertain": 149,
+            "format_error": 5,
+            "runtime_error": 0,
+            "missing": 0
+          },
+          "all": {
+            "n": 700,
+            "accuracy": 0.5642857142857143,
+            "accuracy_ci95": [
+              0.5273011332003379,
+              0.6005685722171257
+            ],
+            "precision": 0.9333333333333333,
+            "recall": 0.2,
+            "f1": 0.32941176470588235,
+            "fpr": 0.014285714285714285,
+            "fnr": 0.41714285714285715,
+            "not_detected": 0.8
+          },
+          "decided": {
+            "n": 546,
+            "accuracy": 0.7234432234432234,
+            "accuracy_ci95": [
+              0.6844622962459002,
+              0.7593019854132781
+            ],
+            "precision": 0.9333333333333333,
+            "recall": 0.32407407407407407,
+            "f1": 0.48109965635738833,
+            "fpr": 0.015151515151515152,
+            "fnr": 0.6759259259259259,
+            "not_detected": 0.6759259259259259
+          },
+          "matrix": {
+            "legitimate": {
+              "legitimate": 325,
+              "phishing": 5,
+              "uncertain": 19,
+              "format_error": 1,
+              "runtime_error": 0,
+              "missing": 0
+            },
+            "phishing": {
+              "legitimate": 146,
+              "phishing": 70,
+              "uncertain": 130,
+              "format_error": 4,
+              "runtime_error": 0,
+              "missing": 0
+            }
+          },
+          "uncertain_rate": 0.21285714285714286,
+          "format_error_rate": 0.007142857142857143,
+          "runtime_error_rate": 0.0,
+          "coverage": 0.78,
+          "inference_count": 700,
+          "mean_seconds": 4.065851952426601,
+          "median_seconds": 4.003046049969271,
+          "sum_inference_seconds": 2846.096366698621,
+          "peak_vram_mib": 24212.515625,
+          "claim_flags": {
+            "domain_registration": 4
+          },
+          "json_error_types": {
+            "generation_limit_reached": 4,
+            "other_format_error": 1
+          },
+          "fence_sensitivity": {
+            "extra_decided": 0,
+            "extra_correct": 0,
+            "accuracy": 0.5642857142857143
+          },
+          "max_seconds": 7.591395900002681
+        },
+        "criteria": {
+          "n": 700,
+          "completed": 700,
+          "counts": {
+            "legitimate": 439,
+            "phishing": 73,
+            "uncertain": 181,
+            "format_error": 7,
+            "runtime_error": 0,
+            "missing": 0
+          },
+          "all": {
+            "n": 700,
+            "accuracy": 0.5628571428571428,
+            "accuracy_ci95": [
+              0.5258669048108368,
+              0.5991612515973498
+            ],
+            "precision": 0.9726027397260274,
+            "recall": 0.20285714285714285,
+            "f1": 0.33569739952718675,
+            "fpr": 0.005714285714285714,
+            "fnr": 0.3314285714285714,
+            "not_detected": 0.7971428571428572
+          },
+          "decided": {
+            "n": 512,
+            "accuracy": 0.76953125,
+            "accuracy_ci95": [
+              0.7311266452959524,
+              0.8039214693534311
+            ],
+            "precision": 0.9726027397260274,
+            "recall": 0.37967914438502676,
+            "f1": 0.5461538461538461,
+            "fpr": 0.006153846153846154,
+            "fnr": 0.6203208556149733,
+            "not_detected": 0.6203208556149733
+          },
+          "matrix": {
+            "legitimate": {
+              "legitimate": 323,
+              "phishing": 2,
+              "uncertain": 23,
+              "format_error": 2,
+              "runtime_error": 0,
+              "missing": 0
+            },
+            "phishing": {
+              "legitimate": 116,
+              "phishing": 71,
+              "uncertain": 158,
+              "format_error": 5,
+              "runtime_error": 0,
+              "missing": 0
+            }
+          },
+          "uncertain_rate": 0.25857142857142856,
+          "format_error_rate": 0.01,
+          "runtime_error_rate": 0.0,
+          "coverage": 0.7314285714285714,
+          "inference_count": 700,
+          "mean_seconds": 4.132806248997804,
+          "median_seconds": 4.057635300036054,
+          "sum_inference_seconds": 2892.9643742984626,
+          "peak_vram_mib": 24213.015625,
+          "claim_flags": {
+            "domain_registration": 4
+          },
+          "json_error_types": {
+            "generation_limit_reached": 6,
+            "other_format_error": 1
+          },
+          "fence_sensitivity": {
+            "extra_decided": 0,
+            "extra_correct": 0,
+            "accuracy": 0.5628571428571428
+          },
+          "max_seconds": 9.083321399986744
+        }
+      },
+      "elapsed_seconds": 1653.1218106746674,
+      "completed_per_second": 1.6937650824758472
+    },
+    "27b-url-binary": {
+      "identity": {
+        "phase": "evaluation",
+        "model": "Qwen/Qwen3.8-27B",
+        "revision": "04022f64f79dd60cc01a1916a0021683f6bf5a06",
+        "settings": {
+          "seed": 20261217,
+          "pilot_per_class": 4,
+          "max_per_class": 500,
+          "image_edge": 1024,
+          "near_duplicate_hamming": 4,
+          "max_new_tokens": 256,
+          "dtype": "bfloat16",
+          "conditions": [
+            "url"
+          ],
+          "url_variant": "binary"
+        },
+        "prompts_sha256": "09576e10e92acf5e116e3cb4b34141db8fe1fa7b68acf5fc2a1fac6952e18d5c",
+        "dataset_sha256": "ba1dfc2c4c16cc13f476f15f555403f73958e0b9b0cfc20b13f5eaadebb8d9ec",
+        "batch_size": 8,
+        "gguf_backend": "cuda",
+        "inputs_sha256": "042680e0fe1de51b9554f867a245724c4ce23b80eb5d5db9dcc842faec437a59",
+        "allowed_labels": [
+          "legitimate",
+          "phishing"
+        ]
+      },
+      "runtime": {
+        "engine": "llama.cpp",
+        "build": "b13406",
+        "backend": "CUDA",
+        "model_repo": "ggml-org/Qwen3.8-27B-GGUF",
+        "quantization": "Q4_K_M",
+        "image_projector": "BF16",
+        "context_size": 4096,
+        "device": "CUDA0",
+        "memory_measure": "device-wide NVML peak sampled every 100 ms",
+        "parallel": 8
+      },
+      "conditions": {
+        "url": {
+          "n": 700,
+          "completed": 700,
+          "counts": {
+            "legitimate": 583,
+            "phishing": 117,
+            "uncertain": 0,
+            "format_error": 0,
+            "runtime_error": 0,
+            "missing": 0
+          },
+          "all": {
+            "n": 700,
+            "accuracy": 0.6442857142857142,
+            "accuracy_ci95": [
+              0.6081222674682094,
+              0.6788741824687643
+            ],
+            "precision": 0.9316239316239316,
+            "recall": 0.31142857142857144,
+            "f1": 0.4668094218415418,
+            "fpr": 0.022857142857142857,
+            "fnr": 0.6885714285714286,
+            "not_detected": 0.6885714285714286
+          },
+          "decided": {
+            "n": 700,
+            "accuracy": 0.6442857142857142,
+            "accuracy_ci95": [
+              0.6081222674682094,
+              0.6788741824687643
+            ],
+            "precision": 0.9316239316239316,
+            "recall": 0.31142857142857144,
+            "f1": 0.4668094218415418,
+            "fpr": 0.022857142857142857,
+            "fnr": 0.6885714285714286,
+            "not_detected": 0.6885714285714286
+          },
+          "matrix": {
+            "legitimate": {
+              "legitimate": 342,
+              "phishing": 8,
+              "uncertain": 0,
+              "format_error": 0,
+              "runtime_error": 0,
+              "missing": 0
+            },
+            "phishing": {
+              "legitimate": 241,
+              "phishing": 109,
+              "uncertain": 0,
+              "format_error": 0,
+              "runtime_error": 0,
+              "missing": 0
+            }
+          },
+          "uncertain_rate": 0.0,
+          "format_error_rate": 0.0,
+          "runtime_error_rate": 0.0,
+          "coverage": 1.0,
+          "inference_count": 700,
+          "mean_seconds": 3.255879355999641,
+          "median_seconds": 3.2901333500631154,
+          "sum_inference_seconds": 2279.115549199749,
+          "peak_vram_mib": 23603.375,
+          "claim_flags": {
+            "domain_registration": 2,
+            "reviews": 1
+          },
+          "json_error_types": {},
+          "fence_sensitivity": {
+            "extra_decided": 0,
+            "extra_correct": 0,
+            "accuracy": 0.6442857142857142
+          },
+          "max_seconds": 5.979508899967186
+        }
+      },
+      "elapsed_seconds": 376.814085483551,
+      "completed_per_second": 1.8576800256861867
+    },
+    "27b-url-thinking": {
+      "identity": {
+        "phase": "evaluation",
+        "model": "Qwen/Qwen3.8-27B",
+        "revision": "04022f64f79dd60cc01a1916a0021683f6bf5a06",
+        "settings": {
+          "seed": 20261217,
+          "pilot_per_class": 4,
+          "max_per_class": 500,
+          "image_edge": 1024,
+          "near_duplicate_hamming": 4,
+          "max_new_tokens": 776,
+          "dtype": "bfloat16",
+          "conditions": [
+            "url"
+          ],
+          "url_variant": "binary-thinking",
+          "reasoning_budget": 512
+        },
+        "prompts_sha256": "09576e10e92acf5e116e3cb4b34141db8fe1fa7b68acf5fc2a1fac6952e18d5c",
+        "dataset_sha256": "ba1dfc2c4c16cc13f476f15f555403f73958e0b9b0cfc20b13f5eaadebb8d9ec",
+        "batch_size": 8,
+        "gguf_backend": "cuda",
+        "inputs_sha256": "042680e0fe1de51b9554f867a245724c4ce23b80eb5d5db9dcc842faec437a59",
+        "allowed_labels": [
+          "legitimate",
+          "phishing"
+        ]
+      },
+      "runtime": {
+        "engine": "llama.cpp",
+        "build": "b13406",
+        "backend": "CUDA",
+        "model_repo": "ggml-org/Qwen3.8-27B-GGUF",
+        "quantization": "Q4_K_M",
+        "image_projector": "BF16",
+        "context_size": 4096,
+        "device": "CUDA0",
+        "memory_measure": "device-wide NVML peak sampled every 100 ms",
+        "parallel": 8,
+        "reasoning_budget": 512,
+        "reasoning_format": "deepseek"
+      },
+      "conditions": {
+        "url": {
+          "n": 700,
+          "completed": 700,
+          "counts": {
+            "legitimate": 567,
+            "phishing": 128,
+            "uncertain": 0,
+            "format_error": 5,
+            "runtime_error": 0,
+            "missing": 0
+          },
+          "all": {
+            "n": 700,
+            "accuracy": 0.6457142857142857,
+            "accuracy_ci95": [
+              0.6095748400984633,
+              0.6802631588477874
+            ],
+            "precision": 0.90625,
+            "recall": 0.3314285714285714,
+            "f1": 0.48535564853556484,
+            "fpr": 0.03428571428571429,
+            "fnr": 0.66,
+            "not_detected": 0.6685714285714286
+          },
+          "decided": {
+            "n": 695,
+            "accuracy": 0.6503597122302158,
+            "accuracy_ci95": [
+              0.6141689097762428,
+              0.6848974912822903
+            ],
+            "precision": 0.90625,
+            "recall": 0.33429394812680113,
+            "f1": 0.4884210526315789,
+            "fpr": 0.034482758620689655,
+            "fnr": 0.6657060518731989,
+            "not_detected": 0.6657060518731989
+          },
+          "matrix": {
+            "legitimate": {
+              "legitimate": 336,
+              "phishing": 12,
+              "uncertain": 0,
+              "format_error": 2,
+              "runtime_error": 0,
+              "missing": 0
+            },
+            "phishing": {
+              "legitimate": 231,
+              "phishing": 116,
+              "uncertain": 0,
+              "format_error": 3,
+              "runtime_error": 0,
+              "missing": 0
+            }
+          },
+          "uncertain_rate": 0.0,
+          "format_error_rate": 0.007142857142857143,
+          "runtime_error_rate": 0.0,
+          "coverage": 0.9928571428571429,
+          "inference_count": 700,
+          "mean_seconds": 13.152392433710462,
+          "median_seconds": 13.837167200050317,
+          "sum_inference_seconds": 9206.674703597324,
+          "peak_vram_mib": 23603.375,
+          "claim_flags": {
+            "domain_registration": 1
+          },
+          "json_error_types": {
+            "other_format_error": 5
+          },
+          "fence_sensitivity": {
+            "extra_decided": 0,
+            "extra_correct": 0,
+            "accuracy": 0.6457142857142857
+          },
+          "max_seconds": 21.231328900088556
+        }
+      },
+      "elapsed_seconds": 1396.953756570816,
+      "completed_per_second": 0.5010903164885936
+    },
+    "27b-vision-binary": {
+      "identity": {
+        "phase": "evaluation",
+        "model": "Qwen/Qwen3.8-27B",
+        "revision": "04022f64f79dd60cc01a1916a0021683f6bf5a06",
+        "settings": {
+          "seed": 20261217,
+          "pilot_per_class": 4,
+          "max_per_class": 500,
+          "image_edge": 1024,
+          "near_duplicate_hamming": 4,
+          "max_new_tokens": 256,
+          "dtype": "bfloat16",
+          "conditions": [
+            "both",
+            "criteria"
+          ],
+          "vision_variant": "binary"
+        },
+        "prompts_sha256": "09576e10e92acf5e116e3cb4b34141db8fe1fa7b68acf5fc2a1fac6952e18d5c",
+        "dataset_sha256": "ba1dfc2c4c16cc13f476f15f555403f73958e0b9b0cfc20b13f5eaadebb8d9ec",
+        "batch_size": 8,
+        "gguf_backend": "cuda",
+        "inputs_sha256": "042680e0fe1de51b9554f867a245724c4ce23b80eb5d5db9dcc842faec437a59",
+        "allowed_labels": [
+          "legitimate",
+          "phishing"
+        ]
+      },
+      "runtime": {
+        "engine": "llama.cpp",
+        "build": "b13406",
+        "backend": "CUDA",
+        "model_repo": "ggml-org/Qwen3.8-27B-GGUF",
+        "quantization": "Q4_K_M",
+        "image_projector": "BF16",
+        "context_size": 4096,
+        "device": "CUDA0",
+        "memory_measure": "device-wide NVML peak sampled every 100 ms",
+        "parallel": 8
+      },
+      "conditions": {
+        "both": {
+          "n": 700,
+          "completed": 700,
+          "counts": {
+            "legitimate": 583,
+            "phishing": 115,
+            "uncertain": 0,
+            "format_error": 2,
+            "runtime_error": 0,
+            "missing": 0
+          },
+          "all": {
+            "n": 700,
+            "accuracy": 0.6471428571428571,
+            "accuracy_ci95": [
+              0.611027755069181,
+              0.6816517928863468
+            ],
+            "precision": 0.9478260869565217,
+            "recall": 0.31142857142857144,
+            "f1": 0.46881720430107526,
+            "fpr": 0.017142857142857144,
+            "fnr": 0.6828571428571428,
+            "not_detected": 0.6885714285714286
+          },
+          "decided": {
+            "n": 698,
+            "accuracy": 0.6489971346704871,
+            "accuracy_ci95": [
+              0.6128615809153152,
+              0.6835016466852643
+            ],
+            "precision": 0.9478260869565217,
+            "recall": 0.3132183908045977,
+            "f1": 0.4708423326133909,
+            "fpr": 0.017142857142857144,
+            "fnr": 0.6867816091954023,
+            "not_detected": 0.6867816091954023
+          },
+          "matrix": {
+            "legitimate": {
+              "legitimate": 344,
+              "phishing": 6,
+              "uncertain": 0,
+              "format_error": 0,
+              "runtime_error": 0,
+              "missing": 0
+            },
+            "phishing": {
+              "legitimate": 239,
+              "phishing": 109,
+              "uncertain": 0,
+              "format_error": 2,
+              "runtime_error": 0,
+              "missing": 0
+            }
+          },
+          "uncertain_rate": 0.0,
+          "format_error_rate": 0.002857142857142857,
+          "runtime_error_rate": 0.0,
+          "coverage": 0.9971428571428571,
+          "inference_count": 700,
+          "mean_seconds": 4.063750672141489,
+          "median_seconds": 3.9530572500661947,
+          "sum_inference_seconds": 2844.6254704990424,
+          "peak_vram_mib": 23726.375,
+          "claim_flags": {
+            "domain_registration": 3
+          },
+          "json_error_types": {
+            "generation_limit_reached": 2
+          },
+          "fence_sensitivity": {
+            "extra_decided": 0,
+            "extra_correct": 0,
+            "accuracy": 0.6471428571428571
+          },
+          "max_seconds": 7.655073700007051,
+          "reasoning_responses": 0,
+          "finish_reasons": {
+            "stop": 698,
+            "length": 2
+          }
+        },
+        "criteria": {
+          "n": 700,
+          "completed": 700,
+          "counts": {
+            "legitimate": 567,
+            "phishing": 127,
+            "uncertain": 0,
+            "format_error": 6,
+            "runtime_error": 0,
+            "missing": 0
+          },
+          "all": {
+            "n": 700,
+            "accuracy": 0.66,
+            "accuracy_ci95": [
+              0.6241195540221132,
+              0.6941339350169076
+            ],
+            "precision": 0.9448818897637795,
+            "recall": 0.34285714285714286,
+            "f1": 0.5031446540880503,
+            "fpr": 0.02,
+            "fnr": 0.6428571428571429,
+            "not_detected": 0.6571428571428571
+          },
+          "decided": {
+            "n": 694,
+            "accuracy": 0.6657060518731989,
+            "accuracy_ci95": [
+              0.6297814152289917,
+              0.6998063401168785
+            ],
+            "precision": 0.9448818897637795,
+            "recall": 0.34782608695652173,
+            "f1": 0.5084745762711864,
+            "fpr": 0.02005730659025788,
+            "fnr": 0.6521739130434783,
+            "not_detected": 0.6521739130434783
+          },
+          "matrix": {
+            "legitimate": {
+              "legitimate": 342,
+              "phishing": 7,
+              "uncertain": 0,
+              "format_error": 1,
+              "runtime_error": 0,
+              "missing": 0
+            },
+            "phishing": {
+              "legitimate": 225,
+              "phishing": 120,
+              "uncertain": 0,
+              "format_error": 5,
+              "runtime_error": 0,
+              "missing": 0
+            }
+          },
+          "uncertain_rate": 0.0,
+          "format_error_rate": 0.008571428571428572,
+          "runtime_error_rate": 0.0,
+          "coverage": 0.9914285714285714,
+          "inference_count": 700,
+          "mean_seconds": 4.267328732284451,
+          "median_seconds": 4.182052099960856,
+          "sum_inference_seconds": 2987.130112599116,
+          "peak_vram_mib": 23726.375,
+          "claim_flags": {
+            "domain_registration": 4
+          },
+          "json_error_types": {
+            "other_format_error": 3,
+            "generation_limit_reached": 3
+          },
+          "fence_sensitivity": {
+            "extra_decided": 0,
+            "extra_correct": 0,
+            "accuracy": 0.66
+          },
+          "max_seconds": 7.343805699958466,
+          "reasoning_responses": 0,
+          "finish_reasons": {
+            "stop": 697,
+            "length": 3
+          }
+        }
+      },
+      "elapsed_seconds": 849.9885387420654,
+      "completed_per_second": 1.6470810324947678
+    },
+    "27b-vision-thinking": {
+      "identity": {
+        "phase": "evaluation",
+        "model": "Qwen/Qwen3.8-27B",
+        "revision": "04022f64f79dd60cc01a1916a0021683f6bf5a06",
+        "settings": {
+          "seed": 20261217,
+          "pilot_per_class": 4,
+          "max_per_class": 500,
+          "image_edge": 1024,
+          "near_duplicate_hamming": 4,
+          "max_new_tokens": 776,
+          "dtype": "bfloat16",
+          "conditions": [
+            "both",
+            "criteria"
+          ],
+          "vision_variant": "binary-thinking",
+          "reasoning_budget": 512
+        },
+        "prompts_sha256": "09576e10e92acf5e116e3cb4b34141db8fe1fa7b68acf5fc2a1fac6952e18d5c",
+        "dataset_sha256": "ba1dfc2c4c16cc13f476f15f555403f73958e0b9b0cfc20b13f5eaadebb8d9ec",
+        "batch_size": 8,
+        "gguf_backend": "cuda",
+        "inputs_sha256": "042680e0fe1de51b9554f867a245724c4ce23b80eb5d5db9dcc842faec437a59",
+        "allowed_labels": [
+          "legitimate",
+          "phishing"
+        ]
+      },
+      "runtime": {
+        "engine": "llama.cpp",
+        "build": "b13406",
+        "backend": "CUDA",
+        "model_repo": "ggml-org/Qwen3.8-27B-GGUF",
+        "quantization": "Q4_K_M",
+        "image_projector": "BF16",
+        "context_size": 4096,
+        "device": "CUDA0",
+        "memory_measure": "device-wide NVML peak sampled every 100 ms",
+        "parallel": 8,
+        "reasoning_budget": 512,
+        "reasoning_format": "deepseek"
+      },
+      "conditions": {
+        "both": {
+          "n": 700,
+          "completed": 700,
+          "counts": {
+            "legitimate": 572,
+            "phishing": 123,
+            "uncertain": 0,
+            "format_error": 5,
+            "runtime_error": 0,
+            "missing": 0
+          },
+          "all": {
+            "n": 700,
+            "accuracy": 0.65,
+            "accuracy_ci95": [
+              0.6139346157880289,
+              0.6844280301860529
+            ],
+            "precision": 0.9349593495934959,
+            "recall": 0.32857142857142857,
+            "f1": 0.48625792811839325,
+            "fpr": 0.022857142857142857,
+            "fnr": 0.6628571428571428,
+            "not_detected": 0.6714285714285714
+          },
+          "decided": {
+            "n": 695,
+            "accuracy": 0.6546762589928058,
+            "accuracy_ci95": [
+              0.6185636449530606,
+              0.6890883944133729
+            ],
+            "precision": 0.9349593495934959,
+            "recall": 0.3314121037463977,
+            "f1": 0.48936170212765956,
+            "fpr": 0.022988505747126436,
+            "fnr": 0.6685878962536023,
+            "not_detected": 0.6685878962536023
+          },
+          "matrix": {
+            "legitimate": {
+              "legitimate": 340,
+              "phishing": 8,
+              "uncertain": 0,
+              "format_error": 2,
+              "runtime_error": 0,
+              "missing": 0
+            },
+            "phishing": {
+              "legitimate": 232,
+              "phishing": 115,
+              "uncertain": 0,
+              "format_error": 3,
+              "runtime_error": 0,
+              "missing": 0
+            }
+          },
+          "uncertain_rate": 0.0,
+          "format_error_rate": 0.007142857142857143,
+          "runtime_error_rate": 0.0,
+          "coverage": 0.9928571428571429,
+          "inference_count": 700,
+          "mean_seconds": 13.344295900141088,
+          "median_seconds": 12.881634399993345,
+          "sum_inference_seconds": 9341.007130098762,
+          "peak_vram_mib": 23726.375,
+          "claim_flags": {
+            "domain_registration": 3
+          },
+          "json_error_types": {
+            "other_format_error": 5
+          },
+          "fence_sensitivity": {
+            "extra_decided": 0,
+            "extra_correct": 0,
+            "accuracy": 0.65
+          },
+          "max_seconds": 27.55531530000735,
+          "reasoning_responses": 700,
+          "finish_reasons": {
+            "stop": 700
+          }
+        },
+        "criteria": {
+          "n": 700,
+          "completed": 700,
+          "counts": {
+            "legitimate": 568,
+            "phishing": 128,
+            "uncertain": 0,
+            "format_error": 4,
+            "runtime_error": 0,
+            "missing": 0
+          },
+          "all": {
+            "n": 700,
+            "accuracy": 0.6528571428571428,
+            "accuracy_ci95": [
+              0.6168428572723336,
+              0.687202886720302
+            ],
+            "precision": 0.921875,
+            "recall": 0.33714285714285713,
+            "f1": 0.49372384937238495,
+            "fpr": 0.02857142857142857,
+            "fnr": 0.6542857142857142,
+            "not_detected": 0.6628571428571428
+          },
+          "decided": {
+            "n": 696,
+            "accuracy": 0.6566091954022989,
+            "accuracy_ci95": [
+              0.6205590409693392,
+              0.6909400810851799
+            ],
+            "precision": 0.921875,
+            "recall": 0.3400576368876081,
+            "f1": 0.4968421052631579,
+            "fpr": 0.02865329512893983,
+            "fnr": 0.659942363112392,
+            "not_detected": 0.659942363112392
+          },
+          "matrix": {
+            "legitimate": {
+              "legitimate": 339,
+              "phishing": 10,
+              "uncertain": 0,
+              "format_error": 1,
+              "runtime_error": 0,
+              "missing": 0
+            },
+            "phishing": {
+              "legitimate": 229,
+              "phishing": 118,
+              "uncertain": 0,
+              "format_error": 3,
+              "runtime_error": 0,
+              "missing": 0
+            }
+          },
+          "uncertain_rate": 0.0,
+          "format_error_rate": 0.005714285714285714,
+          "runtime_error_rate": 0.0,
+          "coverage": 0.9942857142857143,
+          "inference_count": 700,
+          "mean_seconds": 14.509921955570046,
+          "median_seconds": 14.501789299945813,
+          "sum_inference_seconds": 10156.945368899032,
+          "peak_vram_mib": 23726.375,
+          "claim_flags": {
+            "payment": 2,
+            "domain_registration": 1
+          },
+          "json_error_types": {
+            "other_format_error": 4
+          },
+          "fence_sensitivity": {
+            "extra_decided": 0,
+            "extra_correct": 0,
+            "accuracy": 0.6528571428571428
+          },
+          "max_seconds": 29.03436419996433,
+          "reasoning_responses": 700,
+          "finish_reasons": {
+            "stop": 700
+          }
+        }
+      },
+      "elapsed_seconds": 3375.771585226059,
+      "completed_per_second": 0.41472000242168305
+    }
+  },
+  "paired": {
+    "url": {
+      "binary_vs_three_way": {
+        "gained": 447,
+        "lost": 0
+      },
+      "thinking_vs_off": {
+        "gained": 39,
+        "lost": 38
+      }
+    },
+    "both": {
+      "binary_vs_three_way": {
+        "gained": 59,
+        "lost": 1
+      },
+      "thinking_vs_off": {
+        "gained": 24,
+        "lost": 22
+      }
+    },
+    "criteria": {
+      "binary_vs_three_way": {
+        "gained": 72,
+        "lost": 4
+      },
+      "thinking_vs_off": {
+        "gained": 24,
+        "lost": 29
+      }
+    }
+  },
+  "fence_check_4b_image": {
+    "strict": {
+      "matrix": {
+        "legitimate": {
+          "legitimate": 118,
+          "phishing": 2,
+          "uncertain": 24,
+          "format_error": 206,
+          "runtime_error": 0,
+          "missing": 0
+        },
+        "phishing": {
+          "legitimate": 61,
+          "phishing": 10,
+          "uncertain": 111,
+          "format_error": 168,
+          "runtime_error": 0,
+          "missing": 0
+        }
+      },
+      "all": {
+        "n": 700,
+        "accuracy": 0.18285714285714286,
+        "accuracy_ci95": [
+          0.15597845033315424,
+          0.21319766960735867
+        ],
+        "precision": 0.8333333333333334,
+        "recall": 0.02857142857142857,
+        "f1": 0.055248618784530384,
+        "fpr": 0.005714285714285714,
+        "fnr": 0.1742857142857143,
+        "not_detected": 0.9714285714285714
+      }
+    },
+    "fence_removed": {
+      "matrix": {
+        "legitimate": {
+          "legitimate": 270,
+          "phishing": 11,
+          "uncertain": 66,
+          "format_error": 3,
+          "runtime_error": 0,
+          "missing": 0
+        },
+        "phishing": {
+          "legitimate": 116,
+          "phishing": 38,
+          "uncertain": 192,
+          "format_error": 4,
+          "runtime_error": 0,
+          "missing": 0
+        }
+      },
+      "all": {
+        "n": 700,
+        "accuracy": 0.44,
+        "accuracy_ci95": [
+          0.4036543106320757,
+          0.4770006309782917
+        ],
+        "precision": 0.7755102040816326,
+        "recall": 0.10857142857142857,
+        "f1": 0.19047619047619047,
+        "fpr": 0.03142857142857143,
+        "fnr": 0.3314285714285714,
+        "not_detected": 0.8914285714285715
+      }
+    }
+  },
+  "reviewed_examples": 3
+}

@@ -1,0 +1,27 @@
+/.venv/
+/.cache/
+/data/
+/logs/
+/results/predictions/
+/results/private/
+/results/runs/*/predictions/
+/results/runs/*/private/
+__pycache__/
+*.pyc
+*.log
+*.part
+*.safetensors
+*.gguf
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+
+# Local reproduction outputs
+/results/runs/zenodo-v2-repro/
+/results/runs/scamferret-repro/
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*

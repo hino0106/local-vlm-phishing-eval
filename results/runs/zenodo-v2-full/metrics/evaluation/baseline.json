@@ -1,0 +1,77 @@
+{
+  "model": "URL logistic regression",
+  "training_counts": {
+    "legitimate": 5000,
+    "phishing": 5000
+  },
+  "evaluation_domains_excluded_from_training": 708,
+  "seed": 20261217,
+  "l2": 0.01,
+  "steps": 250,
+  "matrix": {
+    "legitimate": {
+      "legitimate": 349,
+      "phishing": 1,
+      "uncertain": 0,
+      "format_error": 0,
+      "runtime_error": 0,
+      "missing": 0
+    },
+    "phishing": {
+      "legitimate": 31,
+      "phishing": 319,
+      "uncertain": 0,
+      "format_error": 0,
+      "runtime_error": 0,
+      "missing": 0
+    }
+  },
+  "all": {
+    "n": 700,
+    "accuracy": 0.9542857142857143,
+    "accuracy_ci95": [
+      0.936178006820436,
+      0.9674345781296403
+    ],
+    "precision": 0.996875,
+    "recall": 0.9114285714285715,
+    "f1": 0.9522388059701492,
+    "fpr": 0.002857142857142857,
+    "fnr": 0.08857142857142856,
+    "not_detected": 0.08857142857142856
+  },
+  "path_only_diagnostic": {
+    "matrix": {
+      "legitimate": {
+        "legitimate": 350,
+        "phishing": 0,
+        "uncertain": 0,
+        "format_error": 0,
+        "runtime_error": 0,
+        "missing": 0
+      },
+      "phishing": {
+        "legitimate": 73,
+        "phishing": 277,
+        "uncertain": 0,
+        "format_error": 0,
+        "runtime_error": 0,
+        "missing": 0
+      }
+    },
+    "all": {
+      "n": 700,
+      "accuracy": 0.8957142857142857,
+      "accuracy_ci95": [
+        0.8708723180925915,
+        0.9162367574771291
+      ],
+      "precision": 1.0,
+      "recall": 0.7914285714285715,
+      "f1": 0.8835725677830941,
+      "fpr": 0.0,
+      "fnr": 0.20857142857142857,
+      "not_detected": 0.20857142857142857
+    }
+  }
+}

@@ -1,0 +1,1064 @@
+{
+  "phase": "evaluation",
+  "model": "Qwen/Qwen3.8-27B",
+  "runs": {
+    "original": {
+      "n": 700,
+      "completed": 700,
+      "counts": {
+        "legitimate": 1,
+        "phishing": 3,
+        "uncertain": 696,
+        "format_error": 0,
+        "runtime_error": 0,
+        "missing": 0
+      },
+      "all": {
+        "n": 700,
+        "accuracy": 0.005714285714285714,
+        "accuracy_ci95": [
+          0.0022243515484418625,
+          0.014599691241726847
+        ],
+        "precision": 1.0,
+        "recall": 0.008571428571428572,
+        "f1": 0.0169971671388102,
+        "fpr": 0.0,
+        "fnr": 0.0,
+        "not_detected": 0.9914285714285714
+      },
+      "decided": {
+        "n": 4,
+        "accuracy": 1.0,
+        "accuracy_ci95": [
+          0.5101091635454027,
+          1
+        ],
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fnr": 0.0,
+        "not_detected": 0.0
+      },
+      "matrix": {
+        "legitimate": {
+          "legitimate": 1,
+          "phishing": 0,
+          "uncertain": 349,
+          "format_error": 0,
+          "runtime_error": 0,
+          "missing": 0
+        },
+        "phishing": {
+          "legitimate": 0,
+          "phishing": 3,
+          "uncertain": 347,
+          "format_error": 0,
+          "runtime_error": 0,
+          "missing": 0
+        }
+      },
+      "uncertain_rate": 0.9942857142857143,
+      "format_error_rate": 0.0,
+      "runtime_error_rate": 0.0,
+      "coverage": 0.005714285714285714,
+      "inference_count": 700,
+      "mean_seconds": 2.9011754264256786,
+      "median_seconds": 2.5131235999870114,
+      "sum_inference_seconds": 2030.8227984979749,
+      "peak_vram_mib": 24212.515625,
+      "claim_flags": {
+        "domain_registration": 1
+      },
+      "json_error_types": {},
+      "fence_sensitivity": {
+        "extra_decided": 0,
+        "extra_correct": 0,
+        "accuracy": 0.005714285714285714
+      },
+      "matrix_by_path": {
+        "root": {
+          "legitimate": {
+            "legitimate": 1,
+            "phishing": 0,
+            "uncertain": 349,
+            "format_error": 0,
+            "runtime_error": 0,
+            "missing": 0
+          },
+          "phishing": {
+            "legitimate": 0,
+            "phishing": 0,
+            "uncertain": 73,
+            "format_error": 0,
+            "runtime_error": 0,
+            "missing": 0
+          }
+        },
+        "non_root": {
+          "legitimate": {
+            "legitimate": 0,
+            "phishing": 0,
+            "uncertain": 0,
+            "format_error": 0,
+            "runtime_error": 0,
+            "missing": 0
+          },
+          "phishing": {
+            "legitimate": 0,
+            "phishing": 3,
+            "uncertain": 274,
+            "format_error": 0,
+            "runtime_error": 0,
+            "missing": 0
+          }
+        }
+      },
+      "median_completion_tokens": 55.0,
+      "reasoning_budget": 0,
+      "max_completion_tokens": 256,
+      "elapsed_session_seconds": 1634.1937263011932,
+      "abstention_audit": {
+        "n": 696,
+        "confidence_counts": {
+          "0": 696
+        },
+        "patterns": {
+          "page_content_or_interface": "(?:ページ|サイト)(?:の|内の)?(?:内容|実態|本文|中身|表示)|コンテンツ|スクリーンショット|画像|フォーム|画面|表示内容|実ページ|実際の内容",
+          "operator_or_legitimacy": "運営|所有者|管理者|正規性|正当性|真正性|公式(?:性|サイト|ページ)",
+          "only_url_or_insufficient_information": "URL(?:のみ|だけ|文字列|から)|文字列(?:のみ|だけ|から)|情報(?:不足|が不足|が不十分)",
+          "destination_or_redirect": "リダイレクト|遷移先|転送先|リンク先",
+          "credential_request": "入力要求|情報要求|情報収集|認証情報|資格情報|個人情報|ログイン|パスワード"
+        },
+        "matching_rows": {
+          "evidence": {
+            "page_content_or_interface": 623,
+            "operator_or_legitimacy": 218,
+            "only_url_or_insufficient_information": 316,
+            "destination_or_redirect": 36,
+            "credential_request": 17
+          },
+          "uncertainties": {
+            "page_content_or_interface": 587,
+            "operator_or_legitimacy": 190,
+            "only_url_or_insufficient_information": 29,
+            "destination_or_redirect": 103,
+            "credential_request": 83
+          }
+        }
+      }
+    },
+    "neutral-example": {
+      "n": 700,
+      "completed": 700,
+      "counts": {
+        "legitimate": 18,
+        "phishing": 3,
+        "uncertain": 679,
+        "format_error": 0,
+        "runtime_error": 0,
+        "missing": 0
+      },
+      "all": {
+        "n": 700,
+        "accuracy": 0.025714285714285714,
+        "accuracy_ci95": [
+          0.016326366274777192,
+          0.04027936264526909
+        ],
+        "precision": 1.0,
+        "recall": 0.008571428571428572,
+        "f1": 0.0169971671388102,
+        "fpr": 0.0,
+        "fnr": 0.008571428571428572,
+        "not_detected": 0.9914285714285714
+      },
+      "decided": {
+        "n": 21,
+        "accuracy": 0.8571428571428571,
+        "accuracy_ci95": [
+          0.6536393971937906,
+          0.9501898750027473
+        ],
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6666666666666666,
+        "fpr": 0.0,
+        "fnr": 0.5,
+        "not_detected": 0.5
+      },
+      "matrix": {
+        "legitimate": {
+          "legitimate": 15,
+          "phishing": 0,
+          "uncertain": 335,
+          "format_error": 0,
+          "runtime_error": 0,
+          "missing": 0
+        },
+        "phishing": {
+          "legitimate": 3,
+          "phishing": 3,
+          "uncertain": 344,
+          "format_error": 0,
+          "runtime_error": 0,
+          "missing": 0
+        }
+      },
+      "uncertain_rate": 0.97,
+      "format_error_rate": 0.0,
+      "runtime_error_rate": 0.0,
+      "coverage": 0.03,
+      "inference_count": 700,
+      "mean_seconds": 3.2576020811433306,
+      "median_seconds": 3.2004996999748982,
+      "sum_inference_seconds": 2280.3214568003314,
+      "peak_vram_mib": 23603.375,
+      "claim_flags": {
+        "domain_registration": 2
+      },
+      "json_error_types": {},
+      "fence_sensitivity": {
+        "extra_decided": 0,
+        "extra_correct": 0,
+        "accuracy": 0.025714285714285714
+      },
+      "matrix_by_path": {
+        "root": {
+          "legitimate": {
+            "legitimate": 15,
+            "phishing": 0,
+            "uncertain": 335,
+            "format_error": 0,
+            "runtime_error": 0,
+            "missing": 0
+          },
+          "phishing": {
+            "legitimate": 2,
+            "phishing": 0,
+            "uncertain": 71,
+            "format_error": 0,
+            "runtime_error": 0,
+            "missing": 0
+          }
+        },
+        "non_root": {
+          "legitimate": {
+            "legitimate": 0,
+            "phishing": 0,
+            "uncertain": 0,
+            "format_error": 0,
+            "runtime_error": 0,
+            "missing": 0
+          },
+          "phishing": {
+            "legitimate": 1,
+            "phishing": 3,
+            "uncertain": 273,
+            "format_error": 0,
+            "runtime_error": 0,
+            "missing": 0
+          }
+        }
+      },
+      "median_completion_tokens": 91.0,
+      "reasoning_budget": 0,
+      "max_completion_tokens": 256,
+      "elapsed_session_seconds": 402.5305187702179,
+      "abstention_audit": {
+        "n": 679,
+        "confidence_counts": {
+          "0": 630,
+          "10": 49
+        },
+        "patterns": {
+          "page_content_or_interface": "(?:ページ|サイト)(?:の|内の)?(?:内容|実態|本文|中身|表示)|コンテンツ|スクリーンショット|画像|フォーム|画面|表示内容|実ページ|実際の内容",
+          "operator_or_legitimacy": "運営|所有者|管理者|正規性|正当性|真正性|公式(?:性|サイト|ページ)",
+          "only_url_or_insufficient_information": "URL(?:のみ|だけ|文字列|から)|文字列(?:のみ|だけ|から)|情報(?:不足|が不足|が不十分)",
+          "destination_or_redirect": "リダイレクト|遷移先|転送先|リンク先",
+          "credential_request": "入力要求|情報要求|情報収集|認証情報|資格情報|個人情報|ログイン|パスワード"
+        },
+        "matching_rows": {
+          "evidence": {
+            "page_content_or_interface": 598,
+            "operator_or_legitimacy": 256,
+            "only_url_or_insufficient_information": 333,
+            "destination_or_redirect": 34,
+            "credential_request": 28
+          },
+          "uncertainties": {
+            "page_content_or_interface": 567,
+            "operator_or_legitimacy": 172,
+            "only_url_or_insufficient_information": 20,
+            "destination_or_redirect": 123,
+            "credential_request": 96
+          }
+        }
+      },
+      "reasoning_responses": 0,
+      "finish_reasons": {
+        "stop": 700
+      },
+      "rejected_uncertain": 0
+    },
+    "binary": {
+      "n": 700,
+      "completed": 700,
+      "counts": {
+        "legitimate": 583,
+        "phishing": 117,
+        "uncertain": 0,
+        "format_error": 0,
+        "runtime_error": 0,
+        "missing": 0
+      },
+      "all": {
+        "n": 700,
+        "accuracy": 0.6442857142857142,
+        "accuracy_ci95": [
+          0.6081222674682094,
+          0.6788741824687643
+        ],
+        "precision": 0.9316239316239316,
+        "recall": 0.31142857142857144,
+        "f1": 0.4668094218415418,
+        "fpr": 0.022857142857142857,
+        "fnr": 0.6885714285714286,
+        "not_detected": 0.6885714285714286
+      },
+      "decided": {
+        "n": 700,
+        "accuracy": 0.6442857142857142,
+        "accuracy_ci95": [
+          0.6081222674682094,
+          0.6788741824687643
+        ],
+        "precision": 0.9316239316239316,
+        "recall": 0.31142857142857144,
+        "f1": 0.4668094218415418,
+        "fpr": 0.022857142857142857,
+        "fnr": 0.6885714285714286,
+        "not_detected": 0.6885714285714286
+      },
+      "matrix": {
+        "legitimate": {
+          "legitimate": 342,
+          "phishing": 8,
+          "uncertain": 0,
+          "format_error": 0,
+          "runtime_error": 0,
+          "missing": 0
+        },
+        "phishing": {
+          "legitimate": 241,
+          "phishing": 109,
+          "uncertain": 0,
+          "format_error": 0,
+          "runtime_error": 0,
+          "missing": 0
+        }
+      },
+      "uncertain_rate": 0.0,
+      "format_error_rate": 0.0,
+      "runtime_error_rate": 0.0,
+      "coverage": 1.0,
+      "inference_count": 700,
+      "mean_seconds": 3.255879355999641,
+      "median_seconds": 3.2901333500631154,
+      "sum_inference_seconds": 2279.115549199749,
+      "peak_vram_mib": 23603.375,
+      "claim_flags": {
+        "domain_registration": 2,
+        "reviews": 1
+      },
+      "json_error_types": {},
+      "fence_sensitivity": {
+        "extra_decided": 0,
+        "extra_correct": 0,
+        "accuracy": 0.6442857142857142
+      },
+      "matrix_by_path": {
+        "root": {
+          "legitimate": {
+            "legitimate": 342,
+            "phishing": 8,
+            "uncertain": 0,
+            "format_error": 0,
+            "runtime_error": 0,
+            "missing": 0
+          },
+          "phishing": {
+            "legitimate": 52,
+            "phishing": 21,
+            "uncertain": 0,
+            "format_error": 0,
+            "runtime_error": 0,
+            "missing": 0
+          }
+        },
+        "non_root": {
+          "legitimate": {
+            "legitimate": 0,
+            "phishing": 0,
+            "uncertain": 0,
+            "format_error": 0,
+            "runtime_error": 0,
+            "missing": 0
+          },
+          "phishing": {
+            "legitimate": 189,
+            "phishing": 88,
+            "uncertain": 0,
+            "format_error": 0,
+            "runtime_error": 0,
+            "missing": 0
+          }
+        }
+      },
+      "median_completion_tokens": 88.0,
+      "reasoning_budget": 0,
+      "max_completion_tokens": 256,
+      "elapsed_session_seconds": 376.814085483551,
+      "abstention_audit": {
+        "n": 0,
+        "confidence_counts": {},
+        "patterns": {
+          "page_content_or_interface": "(?:ページ|サイト)(?:の|内の)?(?:内容|実態|本文|中身|表示)|コンテンツ|スクリーンショット|画像|フォーム|画面|表示内容|実ページ|実際の内容",
+          "operator_or_legitimacy": "運営|所有者|管理者|正規性|正当性|真正性|公式(?:性|サイト|ページ)",
+          "only_url_or_insufficient_information": "URL(?:のみ|だけ|文字列|から)|文字列(?:のみ|だけ|から)|情報(?:不足|が不足|が不十分)",
+          "destination_or_redirect": "リダイレクト|遷移先|転送先|リンク先",
+          "credential_request": "入力要求|情報要求|情報収集|認証情報|資格情報|個人情報|ログイン|パスワード"
+        },
+        "matching_rows": {
+          "evidence": {
+            "page_content_or_interface": 0,
+            "operator_or_legitimacy": 0,
+            "only_url_or_insufficient_information": 0,
+            "destination_or_redirect": 0,
+            "credential_request": 0
+          },
+          "uncertainties": {
+            "page_content_or_interface": 0,
+            "operator_or_legitimacy": 0,
+            "only_url_or_insufficient_information": 0,
+            "destination_or_redirect": 0,
+            "credential_request": 0
+          }
+        }
+      },
+      "reasoning_responses": 0,
+      "finish_reasons": {
+        "stop": 700
+      },
+      "rejected_uncertain": 0
+    },
+    "three-thinking": {
+      "n": 700,
+      "completed": 700,
+      "counts": {
+        "legitimate": 0,
+        "phishing": 0,
+        "uncertain": 700,
+        "format_error": 0,
+        "runtime_error": 0,
+        "missing": 0
+      },
+      "all": {
+        "n": 700,
+        "accuracy": 0.0,
+        "accuracy_ci95": [
+          0,
+          0.005457846753060833
+        ],
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "fpr": 0.0,
+        "fnr": 0.0,
+        "not_detected": 1.0
+      },
+      "decided": {
+        "n": 0,
+        "accuracy": null,
+        "accuracy_ci95": null,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "fpr": null,
+        "fnr": null,
+        "not_detected": null
+      },
+      "matrix": {
+        "legitimate": {
+          "legitimate": 0,
+          "phishing": 0,
+          "uncertain": 350,
+          "format_error": 0,
+          "runtime_error": 0,
+          "missing": 0
+        },
+        "phishing": {
+          "legitimate": 0,
+          "phishing": 0,
+          "uncertain": 350,
+          "format_error": 0,
+          "runtime_error": 0,
+          "missing": 0
+        }
+      },
+      "uncertain_rate": 1.0,
+      "format_error_rate": 0.0,
+      "runtime_error_rate": 0.0,
+      "coverage": 0.0,
+      "inference_count": 700,
+      "mean_seconds": 10.972811775569738,
+      "median_seconds": 10.520467450027354,
+      "sum_inference_seconds": 7680.968242898816,
+      "peak_vram_mib": 23603.375,
+      "claim_flags": {},
+      "json_error_types": {},
+      "fence_sensitivity": {
+        "extra_decided": 0,
+        "extra_correct": 0,
+        "accuracy": 0.0
+      },
+      "matrix_by_path": {
+        "root": {
+          "legitimate": {
+            "legitimate": 0,
+            "phishing": 0,
+            "uncertain": 350,
+            "format_error": 0,
+            "runtime_error": 0,
+            "missing": 0
+          },
+          "phishing": {
+            "legitimate": 0,
+            "phishing": 0,
+            "uncertain": 73,
+            "format_error": 0,
+            "runtime_error": 0,
+            "missing": 0
+          }
+        },
+        "non_root": {
+          "legitimate": {
+            "legitimate": 0,
+            "phishing": 0,
+            "uncertain": 0,
+            "format_error": 0,
+            "runtime_error": 0,
+            "missing": 0
+          },
+          "phishing": {
+            "legitimate": 0,
+            "phishing": 0,
+            "uncertain": 277,
+            "format_error": 0,
+            "runtime_error": 0,
+            "missing": 0
+          }
+        }
+      },
+      "median_completion_tokens": 397.0,
+      "reasoning_budget": 512,
+      "max_completion_tokens": 776,
+      "elapsed_session_seconds": 1366.2297134399414,
+      "abstention_audit": {
+        "n": 700,
+        "confidence_counts": {
+          "0": 649,
+          "35": 4,
+          "20": 4,
+          "55": 1,
+          "5": 4,
+          "80": 8,
+          "70": 6,
+          "10": 7,
+          "30": 3,
+          "40": 3,
+          "50": 5,
+          "60": 2,
+          "90": 1,
+          "75": 1,
+          "45": 1,
+          "100": 1
+        },
+        "patterns": {
+          "page_content_or_interface": "(?:ページ|サイト)(?:の|内の)?(?:内容|実態|本文|中身|表示)|コンテンツ|スクリーンショット|画像|フォーム|画面|表示内容|実ページ|実際の内容",
+          "operator_or_legitimacy": "運営|所有者|管理者|正規性|正当性|真正性|公式(?:性|サイト|ページ)",
+          "only_url_or_insufficient_information": "URL(?:のみ|だけ|文字列|から)|文字列(?:のみ|だけ|から)|情報(?:不足|が不足|が不十分)",
+          "destination_or_redirect": "リダイレクト|遷移先|転送先|リンク先",
+          "credential_request": "入力要求|情報要求|情報収集|認証情報|資格情報|個人情報|ログイン|パスワード"
+        },
+        "matching_rows": {
+          "evidence": {
+            "page_content_or_interface": 614,
+            "operator_or_legitimacy": 142,
+            "only_url_or_insufficient_information": 634,
+            "destination_or_redirect": 7,
+            "credential_request": 9
+          },
+          "uncertainties": {
+            "page_content_or_interface": 556,
+            "operator_or_legitimacy": 114,
+            "only_url_or_insufficient_information": 1,
+            "destination_or_redirect": 42,
+            "credential_request": 35
+          }
+        }
+      },
+      "reasoning_responses": 700,
+      "finish_reasons": {
+        "stop": 700
+      },
+      "rejected_uncertain": 0
+    },
+    "binary-thinking": {
+      "n": 700,
+      "completed": 700,
+      "counts": {
+        "legitimate": 567,
+        "phishing": 128,
+        "uncertain": 0,
+        "format_error": 5,
+        "runtime_error": 0,
+        "missing": 0
+      },
+      "all": {
+        "n": 700,
+        "accuracy": 0.6457142857142857,
+        "accuracy_ci95": [
+          0.6095748400984633,
+          0.6802631588477874
+        ],
+        "precision": 0.90625,
+        "recall": 0.3314285714285714,
+        "f1": 0.48535564853556484,
+        "fpr": 0.03428571428571429,
+        "fnr": 0.66,
+        "not_detected": 0.6685714285714286
+      },
+      "decided": {
+        "n": 695,
+        "accuracy": 0.6503597122302158,
+        "accuracy_ci95": [
+          0.6141689097762428,
+          0.6848974912822903
+        ],
+        "precision": 0.90625,
+        "recall": 0.33429394812680113,
+        "f1": 0.4884210526315789,
+        "fpr": 0.034482758620689655,
+        "fnr": 0.6657060518731989,
+        "not_detected": 0.6657060518731989
+      },
+      "matrix": {
+        "legitimate": {
+          "legitimate": 336,
+          "phishing": 12,
+          "uncertain": 0,
+          "format_error": 2,
+          "runtime_error": 0,
+          "missing": 0
+        },
+        "phishing": {
+          "legitimate": 231,
+          "phishing": 116,
+          "uncertain": 0,
+          "format_error": 3,
+          "runtime_error": 0,
+          "missing": 0
+        }
+      },
+      "uncertain_rate": 0.0,
+      "format_error_rate": 0.007142857142857143,
+      "runtime_error_rate": 0.0,
+      "coverage": 0.9928571428571429,
+      "inference_count": 700,
+      "mean_seconds": 13.152392433710462,
+      "median_seconds": 13.837167200050317,
+      "sum_inference_seconds": 9206.674703597324,
+      "peak_vram_mib": 23603.375,
+      "claim_flags": {
+        "domain_registration": 1
+      },
+      "json_error_types": {
+        "other_format_error": 5
+      },
+      "fence_sensitivity": {
+        "extra_decided": 0,
+        "extra_correct": 0,
+        "accuracy": 0.6457142857142857
+      },
+      "matrix_by_path": {
+        "root": {
+          "legitimate": {
+            "legitimate": 336,
+            "phishing": 12,
+            "uncertain": 0,
+            "format_error": 2,
+            "runtime_error": 0,
+            "missing": 0
+          },
+          "phishing": {
+            "legitimate": 42,
+            "phishing": 31,
+            "uncertain": 0,
+            "format_error": 0,
+            "runtime_error": 0,
+            "missing": 0
+          }
+        },
+        "non_root": {
+          "legitimate": {
+            "legitimate": 0,
+            "phishing": 0,
+            "uncertain": 0,
+            "format_error": 0,
+            "runtime_error": 0,
+            "missing": 0
+          },
+          "phishing": {
+            "legitimate": 189,
+            "phishing": 85,
+            "uncertain": 0,
+            "format_error": 3,
+            "runtime_error": 0,
+            "missing": 0
+          }
+        }
+      },
+      "median_completion_tokens": 561.0,
+      "reasoning_budget": 512,
+      "max_completion_tokens": 776,
+      "elapsed_session_seconds": 1396.953756570816,
+      "abstention_audit": {
+        "n": 0,
+        "confidence_counts": {},
+        "patterns": {
+          "page_content_or_interface": "(?:ページ|サイト)(?:の|内の)?(?:内容|実態|本文|中身|表示)|コンテンツ|スクリーンショット|画像|フォーム|画面|表示内容|実ページ|実際の内容",
+          "operator_or_legitimacy": "運営|所有者|管理者|正規性|正当性|真正性|公式(?:性|サイト|ページ)",
+          "only_url_or_insufficient_information": "URL(?:のみ|だけ|文字列|から)|文字列(?:のみ|だけ|から)|情報(?:不足|が不足|が不十分)",
+          "destination_or_redirect": "リダイレクト|遷移先|転送先|リンク先",
+          "credential_request": "入力要求|情報要求|情報収集|認証情報|資格情報|個人情報|ログイン|パスワード"
+        },
+        "matching_rows": {
+          "evidence": {
+            "page_content_or_interface": 0,
+            "operator_or_legitimacy": 0,
+            "only_url_or_insufficient_information": 0,
+            "destination_or_redirect": 0,
+            "credential_request": 0
+          },
+          "uncertainties": {
+            "page_content_or_interface": 0,
+            "operator_or_legitimacy": 0,
+            "only_url_or_insufficient_information": 0,
+            "destination_or_redirect": 0,
+            "credential_request": 0
+          }
+        }
+      },
+      "reasoning_responses": 700,
+      "finish_reasons": {
+        "stop": 700
+      },
+      "rejected_uncertain": 0
+    }
+  },
+  "paired": {
+    "original_to_neutral-example": {
+      "became_correct": 14,
+      "became_incorrect": 0,
+      "originally_uncertain_to_correct": 14
+    },
+    "original_to_binary": {
+      "became_correct": 447,
+      "became_incorrect": 0,
+      "originally_uncertain_to_correct": 447
+    },
+    "original_to_three-thinking": {
+      "became_correct": 0,
+      "became_incorrect": 4,
+      "originally_uncertain_to_correct": 0
+    },
+    "original_to_binary-thinking": {
+      "became_correct": 448,
+      "became_incorrect": 0,
+      "originally_uncertain_to_correct": 448
+    },
+    "neutral-example_to_binary": {
+      "became_correct": 433,
+      "became_incorrect": 0,
+      "originally_uncertain_to_correct": 433
+    },
+    "neutral-example_to_three-thinking": {
+      "became_correct": 0,
+      "became_incorrect": 18,
+      "originally_uncertain_to_correct": 0
+    },
+    "neutral-example_to_binary-thinking": {
+      "became_correct": 434,
+      "became_incorrect": 0,
+      "originally_uncertain_to_correct": 434
+    },
+    "binary_to_three-thinking": {
+      "became_correct": 0,
+      "became_incorrect": 451,
+      "originally_uncertain_to_correct": 0
+    },
+    "binary_to_binary-thinking": {
+      "became_correct": 39,
+      "became_incorrect": 38,
+      "originally_uncertain_to_correct": 0
+    },
+    "three-thinking_to_binary-thinking": {
+      "became_correct": 452,
+      "became_incorrect": 0,
+      "originally_uncertain_to_correct": 452
+    }
+  },
+  "original_withheld_with_other_inputs": {
+    "image": {
+      "n": 696,
+      "completed": 696,
+      "counts": {
+        "legitimate": 544,
+        "phishing": 22,
+        "uncertain": 128,
+        "format_error": 2,
+        "runtime_error": 0,
+        "missing": 0
+      },
+      "all": {
+        "n": 696,
+        "accuracy": 0.5043103448275862,
+        "accuracy_ci95": [
+          0.46724402115555524,
+          0.5413293491762203
+        ],
+        "precision": 0.9545454545454546,
+        "recall": 0.06051873198847262,
+        "f1": 0.11382113821138211,
+        "fpr": 0.0028653295128939827,
+        "fnr": 0.6167146974063401,
+        "not_detected": 0.9394812680115274
+      },
+      "decided": {
+        "n": 566,
+        "accuracy": 0.6201413427561837,
+        "accuracy_ci95": [
+          0.5794732898878174,
+          0.6591895836094119
+        ],
+        "precision": 0.9545454545454546,
+        "recall": 0.08936170212765958,
+        "f1": 0.16342412451361868,
+        "fpr": 0.0030211480362537764,
+        "fnr": 0.9106382978723404,
+        "not_detected": 0.9106382978723404
+      },
+      "matrix": {
+        "legitimate": {
+          "legitimate": 330,
+          "phishing": 1,
+          "uncertain": 18,
+          "format_error": 0,
+          "runtime_error": 0,
+          "missing": 0
+        },
+        "phishing": {
+          "legitimate": 214,
+          "phishing": 21,
+          "uncertain": 110,
+          "format_error": 2,
+          "runtime_error": 0,
+          "missing": 0
+        }
+      },
+      "uncertain_rate": 0.1839080459770115,
+      "format_error_rate": 0.0028735632183908046,
+      "runtime_error_rate": 0.0,
+      "coverage": 0.8132183908045977,
+      "inference_count": 696,
+      "mean_seconds": 3.6643962080440895,
+      "median_seconds": 3.6053866500151344,
+      "sum_inference_seconds": 2550.419760798686,
+      "peak_vram_mib": 24212.515625,
+      "claim_flags": {
+        "url_reference_image_only": 108,
+        "domain_registration": 2,
+        "reviews": 1,
+        "payment": 1
+      },
+      "json_error_types": {
+        "generation_limit_reached": 2
+      },
+      "fence_sensitivity": {
+        "extra_decided": 0,
+        "extra_correct": 0,
+        "accuracy": 0.5043103448275862
+      }
+    },
+    "both": {
+      "n": 696,
+      "completed": 696,
+      "counts": {
+        "legitimate": 470,
+        "phishing": 73,
+        "uncertain": 148,
+        "format_error": 5,
+        "runtime_error": 0,
+        "missing": 0
+      },
+      "all": {
+        "n": 696,
+        "accuracy": 0.5632183908045977,
+        "accuracy_ci95": [
+          0.5261230017548694,
+          0.5996197631111749
+        ],
+        "precision": 0.9315068493150684,
+        "recall": 0.19596541786743515,
+        "f1": 0.3238095238095238,
+        "fpr": 0.014326647564469915,
+        "fnr": 0.4207492795389049,
+        "not_detected": 0.8040345821325648
+      },
+      "decided": {
+        "n": 543,
+        "accuracy": 0.7219152854511971,
+        "accuracy_ci95": [
+          0.682770647576076,
+          0.7579420966985355
+        ],
+        "precision": 0.9315068493150684,
+        "recall": 0.3177570093457944,
+        "f1": 0.4738675958188153,
+        "fpr": 0.015197568389057751,
+        "fnr": 0.6822429906542056,
+        "not_detected": 0.6822429906542056
+      },
+      "matrix": {
+        "legitimate": {
+          "legitimate": 324,
+          "phishing": 5,
+          "uncertain": 19,
+          "format_error": 1,
+          "runtime_error": 0,
+          "missing": 0
+        },
+        "phishing": {
+          "legitimate": 146,
+          "phishing": 68,
+          "uncertain": 129,
+          "format_error": 4,
+          "runtime_error": 0,
+          "missing": 0
+        }
+      },
+      "uncertain_rate": 0.21264367816091953,
+      "format_error_rate": 0.007183908045977011,
+      "runtime_error_rate": 0.0,
+      "coverage": 0.7801724137931034,
+      "inference_count": 696,
+      "mean_seconds": 4.063787008618639,
+      "median_seconds": 4.001675900013652,
+      "sum_inference_seconds": 2828.3957579985727,
+      "peak_vram_mib": 24212.515625,
+      "claim_flags": {
+        "domain_registration": 4
+      },
+      "json_error_types": {
+        "generation_limit_reached": 4,
+        "other_format_error": 1
+      },
+      "fence_sensitivity": {
+        "extra_decided": 0,
+        "extra_correct": 0,
+        "accuracy": 0.5632183908045977
+      }
+    },
+    "criteria": {
+      "n": 696,
+      "completed": 696,
+      "counts": {
+        "legitimate": 437,
+        "phishing": 72,
+        "uncertain": 180,
+        "format_error": 7,
+        "runtime_error": 0,
+        "missing": 0
+      },
+      "all": {
+        "n": 696,
+        "accuracy": 0.5632183908045977,
+        "accuracy_ci95": [
+          0.5261230017548694,
+          0.5996197631111749
+        ],
+        "precision": 0.9722222222222222,
+        "recall": 0.2017291066282421,
+        "f1": 0.3341288782816229,
+        "fpr": 0.0057306590257879654,
+        "fnr": 0.3314121037463977,
+        "not_detected": 0.7982708933717579
+      },
+      "decided": {
+        "n": 509,
+        "accuracy": 0.7701375245579568,
+        "accuracy_ci95": [
+          0.7316433421840971,
+          0.8045847557399219
+        ],
+        "precision": 0.9722222222222222,
+        "recall": 0.3783783783783784,
+        "f1": 0.5447470817120622,
+        "fpr": 0.006172839506172839,
+        "fnr": 0.6216216216216216,
+        "not_detected": 0.6216216216216216
+      },
+      "matrix": {
+        "legitimate": {
+          "legitimate": 322,
+          "phishing": 2,
+          "uncertain": 23,
+          "format_error": 2,
+          "runtime_error": 0,
+          "missing": 0
+        },
+        "phishing": {
+          "legitimate": 115,
+          "phishing": 70,
+          "uncertain": 157,
+          "format_error": 5,
+          "runtime_error": 0,
+          "missing": 0
+        }
+      },
+      "uncertain_rate": 0.25862068965517243,
+      "format_error_rate": 0.010057471264367816,
+      "runtime_error_rate": 0.0,
+      "coverage": 0.7313218390804598,
+      "inference_count": 696,
+      "mean_seconds": 4.132518740658897,
+      "median_seconds": 4.0555425499915145,
+      "sum_inference_seconds": 2876.2330434985925,
+      "peak_vram_mib": 24213.015625,
+      "claim_flags": {
+        "domain_registration": 4
+      },
+      "json_error_types": {
+        "generation_limit_reached": 6,
+        "other_format_error": 1
+      },
+      "fence_sensitivity": {
+        "extra_decided": 0,
+        "extra_correct": 0,
+        "accuracy": 0.5632183908045977
+      }
+    }
+  }
+}

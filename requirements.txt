@@ -1,0 +1,9 @@
+# Install the CUDA-enabled torch and torchvision wheels separately (see README).
+accelerate==1.13.0
+filelock==4.6.1
+transformers==5.16.1
+huggingface-hub==1.30.0
+numpy==2.5.5
+Pillow==12.2.0
+matplotlib==3.10.8
+tldextract==5.3.1

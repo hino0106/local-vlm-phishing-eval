@@ -1,0 +1,397 @@
+{
+  "schema": {
+    "type": "object",
+    "properties": {
+      "prediction": {
+        "type": "string",
+        "enum": [
+          "legitimate",
+          "phishing",
+          "uncertain"
+        ]
+      },
+      "confidence": {
+        "type": "integer",
+        "enum": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100
+        ]
+      },
+      "evidence": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "maxItems": 2
+      },
+      "uncertainties": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "maxItems": 2
+      }
+    },
+    "required": [
+      "prediction",
+      "confidence",
+      "evidence",
+      "uncertainties"
+    ],
+    "additionalProperties": false
+  },
+  "runs": {
+    "control": {
+      "identity": {
+        "phase": "evaluation",
+        "model": "Qwen/Qwen3.5-4B",
+        "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+        "settings": {
+          "seed": 20261217,
+          "pilot_per_class": 4,
+          "max_per_class": 500,
+          "image_edge": 1024,
+          "near_duplicate_hamming": 4,
+          "max_new_tokens": 256,
+          "dtype": "bfloat16",
+          "conditions": [
+            "image"
+          ],
+          "image_output": "control"
+        },
+        "prompts_sha256": "67bea776d3e1ece433ddc4dcfe53a38fd4d81795cd1c1983bf08f038cad89122",
+        "dataset_sha256": "ba1dfc2c4c16cc13f476f15f555403f73958e0b9b0cfc20b13f5eaadebb8d9ec",
+        "batch_size": 32,
+        "inputs_sha256": "042680e0fe1de51b9554f867a245724c4ce23b80eb5d5db9dcc842faec437a59",
+        "allowed_labels": [
+          "legitimate",
+          "phishing",
+          "uncertain"
+        ]
+      },
+      "runtime": {
+        "gpu": "NVIDIA GeForce RTX 5090",
+        "torch": "2.12.1+cu130",
+        "torch_cuda": "13.0",
+        "transformers": "5.16.1"
+      },
+      "conditions": {
+        "image": {
+          "n": 700,
+          "completed": 700,
+          "counts": {
+            "legitimate": 179,
+            "phishing": 12,
+            "uncertain": 135,
+            "format_error": 374,
+            "runtime_error": 0,
+            "missing": 0
+          },
+          "all": {
+            "n": 700,
+            "accuracy": 0.18285714285714286,
+            "accuracy_ci95": [
+              0.15597845033315424,
+              0.21319766960735867
+            ],
+            "precision": 0.8333333333333334,
+            "recall": 0.02857142857142857,
+            "f1": 0.055248618784530384,
+            "fpr": 0.005714285714285714,
+            "fnr": 0.1742857142857143,
+            "not_detected": 0.9714285714285714
+          },
+          "decided": {
+            "n": 191,
+            "accuracy": 0.6701570680628273,
+            "accuracy_ci95": [
+              0.6007010820268126,
+              0.7329034823889018
+            ],
+            "precision": 0.8333333333333334,
+            "recall": 0.14084507042253522,
+            "f1": 0.24096385542168675,
+            "fpr": 0.016666666666666666,
+            "fnr": 0.8591549295774648,
+            "not_detected": 0.8591549295774648
+          },
+          "matrix": {
+            "legitimate": {
+              "legitimate": 118,
+              "phishing": 2,
+              "uncertain": 24,
+              "format_error": 206,
+              "runtime_error": 0,
+              "missing": 0
+            },
+            "phishing": {
+              "legitimate": 61,
+              "phishing": 10,
+              "uncertain": 111,
+              "format_error": 168,
+              "runtime_error": 0,
+              "missing": 0
+            }
+          },
+          "uncertain_rate": 0.19285714285714287,
+          "format_error_rate": 0.5342857142857143,
+          "runtime_error_rate": 0.0,
+          "coverage": 0.27285714285714285,
+          "inference_count": 700,
+          "mean_seconds": 12.107443413145042,
+          "median_seconds": 11.188565299962647,
+          "sum_inference_seconds": 8475.21038920153,
+          "peak_vram_mib": 17058.60693359375,
+          "claim_flags": {
+            "url_reference_image_only": 57,
+            "reviews": 1
+          },
+          "json_error_types": {
+            "valid_if_fence_removed": 367,
+            "other_format_error": 6,
+            "generation_limit_reached": 1
+          },
+          "fence_sensitivity": {
+            "extra_decided": 244,
+            "extra_correct": 180,
+            "accuracy": 0.44
+          },
+          "max_seconds": 26.540075800032355
+        }
+      },
+      "elapsed_seconds": 275.92253589630127,
+      "completed_per_second": 2.5369439206048683,
+      "extra_schema_violations": 0,
+      "median_generated_tokens": 106.0
+    },
+    "schema": {
+      "identity": {
+        "phase": "evaluation",
+        "model": "Qwen/Qwen3.5-4B",
+        "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+        "settings": {
+          "seed": 20261217,
+          "pilot_per_class": 4,
+          "max_per_class": 500,
+          "image_edge": 1024,
+          "near_duplicate_hamming": 4,
+          "max_new_tokens": 256,
+          "dtype": "bfloat16",
+          "conditions": [
+            "image"
+          ],
+          "image_output": "schema",
+          "schema_sha256": "398c86ec5a35566eae9c8eab909388eaf3e026864ca0021bb6ef3ffd8518616c"
+        },
+        "prompts_sha256": "67bea776d3e1ece433ddc4dcfe53a38fd4d81795cd1c1983bf08f038cad89122",
+        "dataset_sha256": "ba1dfc2c4c16cc13f476f15f555403f73958e0b9b0cfc20b13f5eaadebb8d9ec",
+        "batch_size": 32,
+        "inputs_sha256": "042680e0fe1de51b9554f867a245724c4ce23b80eb5d5db9dcc842faec437a59",
+        "allowed_labels": [
+          "legitimate",
+          "phishing",
+          "uncertain"
+        ]
+      },
+      "runtime": {
+        "gpu": "NVIDIA GeForce RTX 5090",
+        "torch": "2.12.1+cu130",
+        "torch_cuda": "13.0",
+        "transformers": "5.16.1",
+        "lm_format_enforcer": "0.11.3"
+      },
+      "conditions": {
+        "image": {
+          "n": 700,
+          "completed": 700,
+          "counts": {
+            "legitimate": 406,
+            "phishing": 44,
+            "uncertain": 245,
+            "format_error": 5,
+            "runtime_error": 0,
+            "missing": 0
+          },
+          "all": {
+            "n": 700,
+            "accuracy": 0.45571428571428574,
+            "accuracy_ci95": [
+              0.4191617510423487,
+              0.4927502296700654
+            ],
+            "precision": 0.8181818181818182,
+            "recall": 0.10285714285714286,
+            "f1": 0.18274111675126903,
+            "fpr": 0.022857142857142857,
+            "fnr": 0.3514285714285714,
+            "not_detected": 0.8971428571428571
+          },
+          "decided": {
+            "n": 450,
+            "accuracy": 0.7088888888888889,
+            "accuracy_ci95": [
+              0.6652893511206797,
+              0.7489522223321237
+            ],
+            "precision": 0.8181818181818182,
+            "recall": 0.22641509433962265,
+            "f1": 0.35467980295566504,
+            "fpr": 0.027491408934707903,
+            "fnr": 0.7735849056603774,
+            "not_detected": 0.7735849056603774
+          },
+          "matrix": {
+            "legitimate": {
+              "legitimate": 283,
+              "phishing": 8,
+              "uncertain": 59,
+              "format_error": 0,
+              "runtime_error": 0,
+              "missing": 0
+            },
+            "phishing": {
+              "legitimate": 123,
+              "phishing": 36,
+              "uncertain": 186,
+              "format_error": 5,
+              "runtime_error": 0,
+              "missing": 0
+            }
+          },
+          "uncertain_rate": 0.35,
+          "format_error_rate": 0.007142857142857143,
+          "runtime_error_rate": 0.0,
+          "coverage": 0.6428571428571429,
+          "inference_count": 700,
+          "mean_seconds": 36.773713166870046,
+          "median_seconds": 36.38704870000947,
+          "sum_inference_seconds": 25741.59921680903,
+          "peak_vram_mib": 17058.60693359375,
+          "claim_flags": {
+            "url_reference_image_only": 110,
+            "domain_registration": 3,
+            "reviews": 1
+          },
+          "json_error_types": {
+            "other_format_error": 5
+          },
+          "fence_sensitivity": {
+            "extra_decided": 0,
+            "extra_correct": 0,
+            "accuracy": 0.45571428571428574
+          },
+          "max_seconds": 53.935974700027145
+        }
+      },
+      "elapsed_seconds": 821.282598733902,
+      "completed_per_second": 0.8523253762823265,
+      "extra_schema_violations": 0,
+      "median_generated_tokens": 66.0,
+      "schema_format_failure_causes": {
+        "unescaped_control_character": 4,
+        "invalid_json": 1
+      }
+    }
+  },
+  "gained_correct": 192,
+  "lost_correct": 1
+}

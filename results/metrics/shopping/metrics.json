@@ -1,0 +1,1363 @@
+[
+  {
+    "n": 24,
+    "completed": 24,
+    "counts": {
+      "legitimate": 2,
+      "phishing": 7,
+      "uncertain": 15,
+      "format_error": 0,
+      "runtime_error": 0,
+      "missing": 0
+    },
+    "all": {
+      "n": 24,
+      "accuracy": 0.375,
+      "accuracy_ci95": [
+        0.21159367559548778,
+        0.5729003755732572
+      ],
+      "precision": 1.0,
+      "recall": 0.5833333333333334,
+      "f1": 0.7368421052631579,
+      "fpr": 0.0,
+      "fnr": 0.0,
+      "not_detected": 0.4166666666666667
+    },
+    "decided": {
+      "n": 9,
+      "accuracy": 1.0,
+      "accuracy_ci95": [
+        0.7008549515804559,
+        1
+      ],
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fpr": 0.0,
+      "fnr": 0.0,
+      "not_detected": 0.0
+    },
+    "matrix": {
+      "legitimate": {
+        "legitimate": 2,
+        "phishing": 0,
+        "uncertain": 10,
+        "format_error": 0,
+        "runtime_error": 0,
+        "missing": 0
+      },
+      "phishing": {
+        "legitimate": 0,
+        "phishing": 7,
+        "uncertain": 5,
+        "format_error": 0,
+        "runtime_error": 0,
+        "missing": 0
+      }
+    },
+    "uncertain_rate": 0.625,
+    "format_error_rate": 0.0,
+    "runtime_error_rate": 0.0,
+    "coverage": 0.375,
+    "inference_count": 24,
+    "mean_seconds": 2.8168148708355147,
+    "median_seconds": 1.9632421499700285,
+    "sum_inference_seconds": 67.60355690005235,
+    "peak_vram_mib": 8818.65478515625,
+    "claim_flags": {
+      "domain_registration": 5,
+      "certificate": 1
+    },
+    "json_error_types": {},
+    "fence_sensitivity": {
+      "extra_decided": 0,
+      "extra_correct": 0,
+      "accuracy": 0.375
+    },
+    "model": "Qwen3.5-4B",
+    "condition": "url",
+    "provenance": {
+      "identity": {
+        "phase": "shopping",
+        "model": "Qwen/Qwen3.5-4B",
+        "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+        "settings": {
+          "seed": 20261217,
+          "pilot_per_class": 4,
+          "max_per_class": 500,
+          "image_edge": 1024,
+          "near_duplicate_hamming": 4,
+          "max_new_tokens": 256,
+          "dtype": "bfloat16",
+          "conditions": [
+            "url",
+            "image",
+            "both",
+            "criteria"
+          ]
+        },
+        "prompts_sha256": "b14da95b5e7f948e6500aecb16d6800d90222fadc285f64d9fd2b8cb01b5b1a0",
+        "dataset_sha256": "38a5338bc810d768abcfcc0c565a3e946d6faac79ccee9224be37aa90779e321"
+      },
+      "runtime": {
+        "gpu": "NVIDIA GeForce RTX 5090",
+        "torch": "2.12.1+cu130",
+        "torch_cuda": "13.0",
+        "transformers": "5.16.1"
+      }
+    },
+    "completed_session_wall_seconds": 331.23696660995483,
+    "run_wall_span_seconds": 331.23696660995483,
+    "unfinished_sessions": 0
+  },
+  {
+    "n": 24,
+    "completed": 24,
+    "counts": {
+      "legitimate": 9,
+      "phishing": 1,
+      "uncertain": 3,
+      "format_error": 11,
+      "runtime_error": 0,
+      "missing": 0
+    },
+    "all": {
+      "n": 24,
+      "accuracy": 0.16666666666666666,
+      "accuracy_ci95": [
+        0.06678676328632951,
+        0.3585307064969906
+      ],
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "fpr": 0.08333333333333333,
+      "fnr": 0.4166666666666667,
+      "not_detected": 1.0
+    },
+    "decided": {
+      "n": 10,
+      "accuracy": 0.4,
+      "accuracy_ci95": [
+        0.16818032970623614,
+        0.6873262302663417
+      ],
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "fpr": 0.2,
+      "fnr": 1.0,
+      "not_detected": 1.0
+    },
+    "matrix": {
+      "legitimate": {
+        "legitimate": 4,
+        "phishing": 1,
+        "uncertain": 3,
+        "format_error": 4,
+        "runtime_error": 0,
+        "missing": 0
+      },
+      "phishing": {
+        "legitimate": 5,
+        "phishing": 0,
+        "uncertain": 0,
+        "format_error": 7,
+        "runtime_error": 0,
+        "missing": 0
+      }
+    },
+    "uncertain_rate": 0.125,
+    "format_error_rate": 0.4583333333333333,
+    "runtime_error_rate": 0.0,
+    "coverage": 0.4166666666666667,
+    "inference_count": 24,
+    "mean_seconds": 4.325382916649687,
+    "median_seconds": 3.97597559998394,
+    "sum_inference_seconds": 103.80918999959249,
+    "peak_vram_mib": 8925.04833984375,
+    "claim_flags": {
+      "url_reference_image_only": 2
+    },
+    "json_error_types": {
+      "valid_if_fence_removed": 10,
+      "generation_limit_reached": 1
+    },
+    "fence_sensitivity": {
+      "extra_decided": 10,
+      "extra_correct": 3,
+      "accuracy": 0.2916666666666667
+    },
+    "model": "Qwen3.5-4B",
+    "condition": "image",
+    "provenance": {
+      "identity": {
+        "phase": "shopping",
+        "model": "Qwen/Qwen3.5-4B",
+        "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+        "settings": {
+          "seed": 20261217,
+          "pilot_per_class": 4,
+          "max_per_class": 500,
+          "image_edge": 1024,
+          "near_duplicate_hamming": 4,
+          "max_new_tokens": 256,
+          "dtype": "bfloat16",
+          "conditions": [
+            "url",
+            "image",
+            "both",
+            "criteria"
+          ]
+        },
+        "prompts_sha256": "b14da95b5e7f948e6500aecb16d6800d90222fadc285f64d9fd2b8cb01b5b1a0",
+        "dataset_sha256": "38a5338bc810d768abcfcc0c565a3e946d6faac79ccee9224be37aa90779e321"
+      },
+      "runtime": {
+        "gpu": "NVIDIA GeForce RTX 5090",
+        "torch": "2.12.1+cu130",
+        "torch_cuda": "13.0",
+        "transformers": "5.16.1"
+      }
+    },
+    "completed_session_wall_seconds": 331.23696660995483,
+    "run_wall_span_seconds": 331.23696660995483,
+    "unfinished_sessions": 0
+  },
+  {
+    "n": 24,
+    "completed": 24,
+    "counts": {
+      "legitimate": 12,
+      "phishing": 8,
+      "uncertain": 4,
+      "format_error": 0,
+      "runtime_error": 0,
+      "missing": 0
+    },
+    "all": {
+      "n": 24,
+      "accuracy": 0.6666666666666666,
+      "accuracy_ci95": [
+        0.4670631683813174,
+        0.8202780967270225
+      ],
+      "precision": 0.875,
+      "recall": 0.5833333333333334,
+      "f1": 0.7,
+      "fpr": 0.08333333333333333,
+      "fnr": 0.25,
+      "not_detected": 0.4166666666666667
+    },
+    "decided": {
+      "n": 20,
+      "accuracy": 0.8,
+      "accuracy_ci95": [
+        0.5839825677481064,
+        0.919342337420202
+      ],
+      "precision": 0.875,
+      "recall": 0.7,
+      "f1": 0.7777777777777778,
+      "fpr": 0.1,
+      "fnr": 0.3,
+      "not_detected": 0.3
+    },
+    "matrix": {
+      "legitimate": {
+        "legitimate": 9,
+        "phishing": 1,
+        "uncertain": 2,
+        "format_error": 0,
+        "runtime_error": 0,
+        "missing": 0
+      },
+      "phishing": {
+        "legitimate": 3,
+        "phishing": 7,
+        "uncertain": 2,
+        "format_error": 0,
+        "runtime_error": 0,
+        "missing": 0
+      }
+    },
+    "uncertain_rate": 0.16666666666666666,
+    "format_error_rate": 0.0,
+    "runtime_error_rate": 0.0,
+    "coverage": 0.8333333333333334,
+    "inference_count": 24,
+    "mean_seconds": 3.208107558338573,
+    "median_seconds": 3.2104205999930855,
+    "sum_inference_seconds": 76.99458140012575,
+    "peak_vram_mib": 8933.37890625,
+    "claim_flags": {
+      "certificate": 1
+    },
+    "json_error_types": {},
+    "fence_sensitivity": {
+      "extra_decided": 0,
+      "extra_correct": 0,
+      "accuracy": 0.6666666666666666
+    },
+    "model": "Qwen3.5-4B",
+    "condition": "both",
+    "provenance": {
+      "identity": {
+        "phase": "shopping",
+        "model": "Qwen/Qwen3.5-4B",
+        "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+        "settings": {
+          "seed": 20261217,
+          "pilot_per_class": 4,
+          "max_per_class": 500,
+          "image_edge": 1024,
+          "near_duplicate_hamming": 4,
+          "max_new_tokens": 256,
+          "dtype": "bfloat16",
+          "conditions": [
+            "url",
+            "image",
+            "both",
+            "criteria"
+          ]
+        },
+        "prompts_sha256": "b14da95b5e7f948e6500aecb16d6800d90222fadc285f64d9fd2b8cb01b5b1a0",
+        "dataset_sha256": "38a5338bc810d768abcfcc0c565a3e946d6faac79ccee9224be37aa90779e321"
+      },
+      "runtime": {
+        "gpu": "NVIDIA GeForce RTX 5090",
+        "torch": "2.12.1+cu130",
+        "torch_cuda": "13.0",
+        "transformers": "5.16.1"
+      }
+    },
+    "completed_session_wall_seconds": 331.23696660995483,
+    "run_wall_span_seconds": 331.23696660995483,
+    "unfinished_sessions": 0
+  },
+  {
+    "n": 24,
+    "completed": 24,
+    "counts": {
+      "legitimate": 10,
+      "phishing": 7,
+      "uncertain": 5,
+      "format_error": 2,
+      "runtime_error": 0,
+      "missing": 0
+    },
+    "all": {
+      "n": 24,
+      "accuracy": 0.5416666666666666,
+      "accuracy_ci95": [
+        0.3507486535891948,
+        0.72108666268789
+      ],
+      "precision": 0.8571428571428571,
+      "recall": 0.5,
+      "f1": 0.631578947368421,
+      "fpr": 0.08333333333333333,
+      "fnr": 0.25,
+      "not_detected": 0.5
+    },
+    "decided": {
+      "n": 17,
+      "accuracy": 0.7647058823529411,
+      "accuracy_ci95": [
+        0.5273820188043501,
+        0.9044495567791988
+      ],
+      "precision": 0.8571428571428571,
+      "recall": 0.6666666666666666,
+      "f1": 0.75,
+      "fpr": 0.125,
+      "fnr": 0.3333333333333333,
+      "not_detected": 0.3333333333333333
+    },
+    "matrix": {
+      "legitimate": {
+        "legitimate": 7,
+        "phishing": 1,
+        "uncertain": 3,
+        "format_error": 1,
+        "runtime_error": 0,
+        "missing": 0
+      },
+      "phishing": {
+        "legitimate": 3,
+        "phishing": 6,
+        "uncertain": 2,
+        "format_error": 1,
+        "runtime_error": 0,
+        "missing": 0
+      }
+    },
+    "uncertain_rate": 0.20833333333333334,
+    "format_error_rate": 0.08333333333333333,
+    "runtime_error_rate": 0.0,
+    "coverage": 0.7083333333333334,
+    "inference_count": 24,
+    "mean_seconds": 3.072954633331392,
+    "median_seconds": 2.9565126500092447,
+    "sum_inference_seconds": 73.7509111999534,
+    "peak_vram_mib": 8952.3154296875,
+    "claim_flags": {},
+    "json_error_types": {
+      "other_format_error": 2
+    },
+    "fence_sensitivity": {
+      "extra_decided": 0,
+      "extra_correct": 0,
+      "accuracy": 0.5416666666666666
+    },
+    "model": "Qwen3.5-4B",
+    "condition": "criteria",
+    "provenance": {
+      "identity": {
+        "phase": "shopping",
+        "model": "Qwen/Qwen3.5-4B",
+        "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+        "settings": {
+          "seed": 20261217,
+          "pilot_per_class": 4,
+          "max_per_class": 500,
+          "image_edge": 1024,
+          "near_duplicate_hamming": 4,
+          "max_new_tokens": 256,
+          "dtype": "bfloat16",
+          "conditions": [
+            "url",
+            "image",
+            "both",
+            "criteria"
+          ]
+        },
+        "prompts_sha256": "b14da95b5e7f948e6500aecb16d6800d90222fadc285f64d9fd2b8cb01b5b1a0",
+        "dataset_sha256": "38a5338bc810d768abcfcc0c565a3e946d6faac79ccee9224be37aa90779e321"
+      },
+      "runtime": {
+        "gpu": "NVIDIA GeForce RTX 5090",
+        "torch": "2.12.1+cu130",
+        "torch_cuda": "13.0",
+        "transformers": "5.16.1"
+      }
+    },
+    "completed_session_wall_seconds": 331.23696660995483,
+    "run_wall_span_seconds": 331.23696660995483,
+    "unfinished_sessions": 0
+  },
+  {
+    "n": 24,
+    "completed": 24,
+    "counts": {
+      "legitimate": 5,
+      "phishing": 5,
+      "uncertain": 11,
+      "format_error": 3,
+      "runtime_error": 0,
+      "missing": 0
+    },
+    "all": {
+      "n": 24,
+      "accuracy": 0.4166666666666667,
+      "accuracy_ci95": [
+        0.24467602609811764,
+        0.6116533413477124
+      ],
+      "precision": 1.0,
+      "recall": 0.4166666666666667,
+      "f1": 0.5882352941176471,
+      "fpr": 0.0,
+      "fnr": 0.0,
+      "not_detected": 0.5833333333333334
+    },
+    "decided": {
+      "n": 10,
+      "accuracy": 1.0,
+      "accuracy_ci95": [
+        0.7224672001371107,
+        0.9999999999999999
+      ],
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fpr": 0.0,
+      "fnr": 0.0,
+      "not_detected": 0.0
+    },
+    "matrix": {
+      "legitimate": {
+        "legitimate": 5,
+        "phishing": 0,
+        "uncertain": 6,
+        "format_error": 1,
+        "runtime_error": 0,
+        "missing": 0
+      },
+      "phishing": {
+        "legitimate": 0,
+        "phishing": 5,
+        "uncertain": 5,
+        "format_error": 2,
+        "runtime_error": 0,
+        "missing": 0
+      }
+    },
+    "uncertain_rate": 0.4583333333333333,
+    "format_error_rate": 0.125,
+    "runtime_error_rate": 0.0,
+    "coverage": 0.4166666666666667,
+    "inference_count": 24,
+    "mean_seconds": 3.1479480333340084,
+    "median_seconds": 2.5641089499695227,
+    "sum_inference_seconds": 75.5507528000162,
+    "peak_vram_mib": 18109.7802734375,
+    "claim_flags": {
+      "certificate": 1
+    },
+    "json_error_types": {
+      "other_format_error": 3
+    },
+    "fence_sensitivity": {
+      "extra_decided": 0,
+      "extra_correct": 0,
+      "accuracy": 0.4166666666666667
+    },
+    "model": "Qwen3.5-9B",
+    "condition": "url",
+    "provenance": {
+      "identity": {
+        "phase": "shopping",
+        "model": "Qwen/Qwen3.5-9B",
+        "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+        "settings": {
+          "seed": 20261217,
+          "pilot_per_class": 4,
+          "max_per_class": 500,
+          "image_edge": 1024,
+          "near_duplicate_hamming": 4,
+          "max_new_tokens": 256,
+          "dtype": "bfloat16",
+          "conditions": [
+            "url",
+            "image",
+            "both",
+            "criteria"
+          ]
+        },
+        "prompts_sha256": "b14da95b5e7f948e6500aecb16d6800d90222fadc285f64d9fd2b8cb01b5b1a0",
+        "dataset_sha256": "38a5338bc810d768abcfcc0c565a3e946d6faac79ccee9224be37aa90779e321"
+      },
+      "runtime": {
+        "gpu": "NVIDIA GeForce RTX 5090",
+        "torch": "2.12.1+cu130",
+        "torch_cuda": "13.0",
+        "transformers": "5.16.1"
+      }
+    },
+    "completed_session_wall_seconds": 409.6800491809845,
+    "run_wall_span_seconds": 409.6800491809845,
+    "unfinished_sessions": 0
+  },
+  {
+    "n": 24,
+    "completed": 24,
+    "counts": {
+      "legitimate": 7,
+      "phishing": 5,
+      "uncertain": 3,
+      "format_error": 9,
+      "runtime_error": 0,
+      "missing": 0
+    },
+    "all": {
+      "n": 24,
+      "accuracy": 0.2916666666666667,
+      "accuracy_ci95": [
+        0.14914648196960875,
+        0.49167693664496637
+      ],
+      "precision": 0.8,
+      "recall": 0.3333333333333333,
+      "f1": 0.47058823529411764,
+      "fpr": 0.08333333333333333,
+      "fnr": 0.3333333333333333,
+      "not_detected": 0.6666666666666666
+    },
+    "decided": {
+      "n": 12,
+      "accuracy": 0.5833333333333334,
+      "accuracy_ci95": [
+        0.31951131254954973,
+        0.8067396863412435
+      ],
+      "precision": 0.8,
+      "recall": 0.5,
+      "f1": 0.6153846153846154,
+      "fpr": 0.25,
+      "fnr": 0.5,
+      "not_detected": 0.5
+    },
+    "matrix": {
+      "legitimate": {
+        "legitimate": 3,
+        "phishing": 1,
+        "uncertain": 3,
+        "format_error": 5,
+        "runtime_error": 0,
+        "missing": 0
+      },
+      "phishing": {
+        "legitimate": 4,
+        "phishing": 4,
+        "uncertain": 0,
+        "format_error": 4,
+        "runtime_error": 0,
+        "missing": 0
+      }
+    },
+    "uncertain_rate": 0.125,
+    "format_error_rate": 0.375,
+    "runtime_error_rate": 0.0,
+    "coverage": 0.5,
+    "inference_count": 24,
+    "mean_seconds": 5.193422266667767,
+    "median_seconds": 3.3893618499860168,
+    "sum_inference_seconds": 124.6421344000264,
+    "peak_vram_mib": 18220.33837890625,
+    "claim_flags": {
+      "url_reference_image_only": 3
+    },
+    "json_error_types": {
+      "generation_limit_reached": 8,
+      "other_format_error": 1
+    },
+    "fence_sensitivity": {
+      "extra_decided": 0,
+      "extra_correct": 0,
+      "accuracy": 0.2916666666666667
+    },
+    "model": "Qwen3.5-9B",
+    "condition": "image",
+    "provenance": {
+      "identity": {
+        "phase": "shopping",
+        "model": "Qwen/Qwen3.5-9B",
+        "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+        "settings": {
+          "seed": 20261217,
+          "pilot_per_class": 4,
+          "max_per_class": 500,
+          "image_edge": 1024,
+          "near_duplicate_hamming": 4,
+          "max_new_tokens": 256,
+          "dtype": "bfloat16",
+          "conditions": [
+            "url",
+            "image",
+            "both",
+            "criteria"
+          ]
+        },
+        "prompts_sha256": "b14da95b5e7f948e6500aecb16d6800d90222fadc285f64d9fd2b8cb01b5b1a0",
+        "dataset_sha256": "38a5338bc810d768abcfcc0c565a3e946d6faac79ccee9224be37aa90779e321"
+      },
+      "runtime": {
+        "gpu": "NVIDIA GeForce RTX 5090",
+        "torch": "2.12.1+cu130",
+        "torch_cuda": "13.0",
+        "transformers": "5.16.1"
+      }
+    },
+    "completed_session_wall_seconds": 409.6800491809845,
+    "run_wall_span_seconds": 409.6800491809845,
+    "unfinished_sessions": 0
+  },
+  {
+    "n": 24,
+    "completed": 24,
+    "counts": {
+      "legitimate": 8,
+      "phishing": 11,
+      "uncertain": 0,
+      "format_error": 5,
+      "runtime_error": 0,
+      "missing": 0
+    },
+    "all": {
+      "n": 24,
+      "accuracy": 0.75,
+      "accuracy_ci95": [
+        0.55100555994846,
+        0.8800063377140499
+      ],
+      "precision": 0.9090909090909091,
+      "recall": 0.8333333333333334,
+      "f1": 0.8695652173913043,
+      "fpr": 0.08333333333333333,
+      "fnr": 0.0,
+      "not_detected": 0.16666666666666666
+    },
+    "decided": {
+      "n": 19,
+      "accuracy": 0.9473684210526315,
+      "accuracy_ci95": [
+        0.753612688331012,
+        0.9906480059376995
+      ],
+      "precision": 0.9090909090909091,
+      "recall": 1.0,
+      "f1": 0.9523809523809523,
+      "fpr": 0.1111111111111111,
+      "fnr": 0.0,
+      "not_detected": 0.0
+    },
+    "matrix": {
+      "legitimate": {
+        "legitimate": 8,
+        "phishing": 1,
+        "uncertain": 0,
+        "format_error": 3,
+        "runtime_error": 0,
+        "missing": 0
+      },
+      "phishing": {
+        "legitimate": 0,
+        "phishing": 10,
+        "uncertain": 0,
+        "format_error": 2,
+        "runtime_error": 0,
+        "missing": 0
+      }
+    },
+    "uncertain_rate": 0.0,
+    "format_error_rate": 0.20833333333333334,
+    "runtime_error_rate": 0.0,
+    "coverage": 0.7916666666666666,
+    "inference_count": 24,
+    "mean_seconds": 4.179188641663738,
+    "median_seconds": 2.83538420003606,
+    "sum_inference_seconds": 100.3005273999297,
+    "peak_vram_mib": 18235.21435546875,
+    "claim_flags": {},
+    "json_error_types": {
+      "generation_limit_reached": 5
+    },
+    "fence_sensitivity": {
+      "extra_decided": 0,
+      "extra_correct": 0,
+      "accuracy": 0.75
+    },
+    "model": "Qwen3.5-9B",
+    "condition": "both",
+    "provenance": {
+      "identity": {
+        "phase": "shopping",
+        "model": "Qwen/Qwen3.5-9B",
+        "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+        "settings": {
+          "seed": 20261217,
+          "pilot_per_class": 4,
+          "max_per_class": 500,
+          "image_edge": 1024,
+          "near_duplicate_hamming": 4,
+          "max_new_tokens": 256,
+          "dtype": "bfloat16",
+          "conditions": [
+            "url",
+            "image",
+            "both",
+            "criteria"
+          ]
+        },
+        "prompts_sha256": "b14da95b5e7f948e6500aecb16d6800d90222fadc285f64d9fd2b8cb01b5b1a0",
+        "dataset_sha256": "38a5338bc810d768abcfcc0c565a3e946d6faac79ccee9224be37aa90779e321"
+      },
+      "runtime": {
+        "gpu": "NVIDIA GeForce RTX 5090",
+        "torch": "2.12.1+cu130",
+        "torch_cuda": "13.0",
+        "transformers": "5.16.1"
+      }
+    },
+    "completed_session_wall_seconds": 409.6800491809845,
+    "run_wall_span_seconds": 409.6800491809845,
+    "unfinished_sessions": 0
+  },
+  {
+    "n": 24,
+    "completed": 24,
+    "counts": {
+      "legitimate": 11,
+      "phishing": 8,
+      "uncertain": 0,
+      "format_error": 5,
+      "runtime_error": 0,
+      "missing": 0
+    },
+    "all": {
+      "n": 24,
+      "accuracy": 0.7916666666666666,
+      "accuracy_ci95": [
+        0.5952954674681133,
+        0.9075517464714814
+      ],
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "f1": 0.8,
+      "fpr": 0.0,
+      "fnr": 0.0,
+      "not_detected": 0.3333333333333333
+    },
+    "decided": {
+      "n": 19,
+      "accuracy": 1.0,
+      "accuracy_ci95": [
+        0.8318207759473837,
+        1
+      ],
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fpr": 0.0,
+      "fnr": 0.0,
+      "not_detected": 0.0
+    },
+    "matrix": {
+      "legitimate": {
+        "legitimate": 11,
+        "phishing": 0,
+        "uncertain": 0,
+        "format_error": 1,
+        "runtime_error": 0,
+        "missing": 0
+      },
+      "phishing": {
+        "legitimate": 0,
+        "phishing": 8,
+        "uncertain": 0,
+        "format_error": 4,
+        "runtime_error": 0,
+        "missing": 0
+      }
+    },
+    "uncertain_rate": 0.0,
+    "format_error_rate": 0.20833333333333334,
+    "runtime_error_rate": 0.0,
+    "coverage": 0.7916666666666666,
+    "inference_count": 24,
+    "mean_seconds": 3.9251109791633403,
+    "median_seconds": 3.116217950009741,
+    "sum_inference_seconds": 94.20266349992016,
+    "peak_vram_mib": 18249.3232421875,
+    "claim_flags": {},
+    "json_error_types": {
+      "generation_limit_reached": 3,
+      "other_format_error": 2
+    },
+    "fence_sensitivity": {
+      "extra_decided": 0,
+      "extra_correct": 0,
+      "accuracy": 0.7916666666666666
+    },
+    "model": "Qwen3.5-9B",
+    "condition": "criteria",
+    "provenance": {
+      "identity": {
+        "phase": "shopping",
+        "model": "Qwen/Qwen3.5-9B",
+        "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+        "settings": {
+          "seed": 20261217,
+          "pilot_per_class": 4,
+          "max_per_class": 500,
+          "image_edge": 1024,
+          "near_duplicate_hamming": 4,
+          "max_new_tokens": 256,
+          "dtype": "bfloat16",
+          "conditions": [
+            "url",
+            "image",
+            "both",
+            "criteria"
+          ]
+        },
+        "prompts_sha256": "b14da95b5e7f948e6500aecb16d6800d90222fadc285f64d9fd2b8cb01b5b1a0",
+        "dataset_sha256": "38a5338bc810d768abcfcc0c565a3e946d6faac79ccee9224be37aa90779e321"
+      },
+      "runtime": {
+        "gpu": "NVIDIA GeForce RTX 5090",
+        "torch": "2.12.1+cu130",
+        "torch_cuda": "13.0",
+        "transformers": "5.16.1"
+      }
+    },
+    "completed_session_wall_seconds": 409.6800491809845,
+    "run_wall_span_seconds": 409.6800491809845,
+    "unfinished_sessions": 0
+  },
+  {
+    "n": 24,
+    "completed": 24,
+    "counts": {
+      "legitimate": 0,
+      "phishing": 0,
+      "uncertain": 24,
+      "format_error": 0,
+      "runtime_error": 0,
+      "missing": 0
+    },
+    "all": {
+      "n": 24,
+      "accuracy": 0.0,
+      "accuracy_ci95": [
+        1.3877787807814457e-17,
+        0.13797620467498017
+      ],
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "fpr": 0.0,
+      "fnr": 0.0,
+      "not_detected": 1.0
+    },
+    "decided": {
+      "n": 0,
+      "accuracy": null,
+      "accuracy_ci95": null,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "fpr": null,
+      "fnr": null,
+      "not_detected": null
+    },
+    "matrix": {
+      "legitimate": {
+        "legitimate": 0,
+        "phishing": 0,
+        "uncertain": 12,
+        "format_error": 0,
+        "runtime_error": 0,
+        "missing": 0
+      },
+      "phishing": {
+        "legitimate": 0,
+        "phishing": 0,
+        "uncertain": 12,
+        "format_error": 0,
+        "runtime_error": 0,
+        "missing": 0
+      }
+    },
+    "uncertain_rate": 1.0,
+    "format_error_rate": 0.0,
+    "runtime_error_rate": 0.0,
+    "coverage": 0.0,
+    "inference_count": 24,
+    "mean_seconds": 1.8781395041636035,
+    "median_seconds": 1.410574399982579,
+    "sum_inference_seconds": 45.07534809992649,
+    "peak_vram_mib": 26166.52734375,
+    "claim_flags": {},
+    "json_error_types": {},
+    "fence_sensitivity": {
+      "extra_decided": 0,
+      "extra_correct": 0,
+      "accuracy": 0.0
+    },
+    "model": "Qwen3.8-27B",
+    "condition": "url",
+    "provenance": {
+      "identity": {
+        "phase": "shopping",
+        "model": "Qwen/Qwen3.8-27B",
+        "revision": "04022f64f79dd60cc01a1916a0021683f6bf5a06",
+        "settings": {
+          "seed": 20261217,
+          "pilot_per_class": 4,
+          "max_per_class": 500,
+          "image_edge": 1024,
+          "near_duplicate_hamming": 4,
+          "max_new_tokens": 256,
+          "dtype": "bfloat16",
+          "conditions": [
+            "url",
+            "image",
+            "both",
+            "criteria"
+          ]
+        },
+        "prompts_sha256": "b14da95b5e7f948e6500aecb16d6800d90222fadc285f64d9fd2b8cb01b5b1a0",
+        "dataset_sha256": "38a5338bc810d768abcfcc0c565a3e946d6faac79ccee9224be37aa90779e321"
+      },
+      "runtime": {
+        "engine": "llama.cpp",
+        "build": "b13406",
+        "backend": "Vulkan",
+        "model_repo": "ggml-org/Qwen3.8-27B-GGUF",
+        "quantization": "Q4_K_M",
+        "image_projector": "BF16",
+        "context_size": 4096,
+        "device": "Vulkan1",
+        "memory_measure": "device-wide NVML peak sampled every 100 ms"
+      }
+    },
+    "completed_session_wall_seconds": 189.7524094581604,
+    "run_wall_span_seconds": 189.7524094581604,
+    "unfinished_sessions": 0
+  },
+  {
+    "n": 24,
+    "completed": 24,
+    "counts": {
+      "legitimate": 21,
+      "phishing": 0,
+      "uncertain": 2,
+      "format_error": 1,
+      "runtime_error": 0,
+      "missing": 0
+    },
+    "all": {
+      "n": 24,
+      "accuracy": 0.375,
+      "accuracy_ci95": [
+        0.21159367559548778,
+        0.5729003755732572
+      ],
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "fpr": 0.0,
+      "fnr": 1.0,
+      "not_detected": 1.0
+    },
+    "decided": {
+      "n": 21,
+      "accuracy": 0.42857142857142855,
+      "accuracy_ci95": [
+        0.2446996892537596,
+        0.6345344563069328
+      ],
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "fpr": 0.0,
+      "fnr": 1.0,
+      "not_detected": 1.0
+    },
+    "matrix": {
+      "legitimate": {
+        "legitimate": 9,
+        "phishing": 0,
+        "uncertain": 2,
+        "format_error": 1,
+        "runtime_error": 0,
+        "missing": 0
+      },
+      "phishing": {
+        "legitimate": 12,
+        "phishing": 0,
+        "uncertain": 0,
+        "format_error": 0,
+        "runtime_error": 0,
+        "missing": 0
+      }
+    },
+    "uncertain_rate": 0.08333333333333333,
+    "format_error_rate": 0.041666666666666664,
+    "runtime_error_rate": 0.0,
+    "coverage": 0.875,
+    "inference_count": 24,
+    "mean_seconds": 1.7811313250034193,
+    "median_seconds": 1.3165090999973472,
+    "sum_inference_seconds": 42.747151800082065,
+    "peak_vram_mib": 26166.52734375,
+    "claim_flags": {
+      "url_reference_image_only": 1
+    },
+    "json_error_types": {
+      "generation_limit_reached": 1
+    },
+    "fence_sensitivity": {
+      "extra_decided": 0,
+      "extra_correct": 0,
+      "accuracy": 0.375
+    },
+    "model": "Qwen3.8-27B",
+    "condition": "image",
+    "provenance": {
+      "identity": {
+        "phase": "shopping",
+        "model": "Qwen/Qwen3.8-27B",
+        "revision": "04022f64f79dd60cc01a1916a0021683f6bf5a06",
+        "settings": {
+          "seed": 20261217,
+          "pilot_per_class": 4,
+          "max_per_class": 500,
+          "image_edge": 1024,
+          "near_duplicate_hamming": 4,
+          "max_new_tokens": 256,
+          "dtype": "bfloat16",
+          "conditions": [
+            "url",
+            "image",
+            "both",
+            "criteria"
+          ]
+        },
+        "prompts_sha256": "b14da95b5e7f948e6500aecb16d6800d90222fadc285f64d9fd2b8cb01b5b1a0",
+        "dataset_sha256": "38a5338bc810d768abcfcc0c565a3e946d6faac79ccee9224be37aa90779e321"
+      },
+      "runtime": {
+        "engine": "llama.cpp",
+        "build": "b13406",
+        "backend": "Vulkan",
+        "model_repo": "ggml-org/Qwen3.8-27B-GGUF",
+        "quantization": "Q4_K_M",
+        "image_projector": "BF16",
+        "context_size": 4096,
+        "device": "Vulkan1",
+        "memory_measure": "device-wide NVML peak sampled every 100 ms"
+      }
+    },
+    "completed_session_wall_seconds": 189.7524094581604,
+    "run_wall_span_seconds": 189.7524094581604,
+    "unfinished_sessions": 0
+  },
+  {
+    "n": 24,
+    "completed": 24,
+    "counts": {
+      "legitimate": 13,
+      "phishing": 4,
+      "uncertain": 6,
+      "format_error": 1,
+      "runtime_error": 0,
+      "missing": 0
+    },
+    "all": {
+      "n": 24,
+      "accuracy": 0.6666666666666666,
+      "accuracy_ci95": [
+        0.4670631683813174,
+        0.8202780967270225
+      ],
+      "precision": 1.0,
+      "recall": 0.3333333333333333,
+      "f1": 0.5,
+      "fpr": 0.0,
+      "fnr": 0.08333333333333333,
+      "not_detected": 0.6666666666666666
+    },
+    "decided": {
+      "n": 17,
+      "accuracy": 0.9411764705882353,
+      "accuracy_ci95": [
+        0.7301796936242461,
+        0.9895395990150025
+      ],
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1": 0.8888888888888888,
+      "fpr": 0.0,
+      "fnr": 0.2,
+      "not_detected": 0.2
+    },
+    "matrix": {
+      "legitimate": {
+        "legitimate": 12,
+        "phishing": 0,
+        "uncertain": 0,
+        "format_error": 0,
+        "runtime_error": 0,
+        "missing": 0
+      },
+      "phishing": {
+        "legitimate": 1,
+        "phishing": 4,
+        "uncertain": 6,
+        "format_error": 1,
+        "runtime_error": 0,
+        "missing": 0
+      }
+    },
+    "uncertain_rate": 0.25,
+    "format_error_rate": 0.041666666666666664,
+    "runtime_error_rate": 0.0,
+    "coverage": 0.7083333333333334,
+    "inference_count": 24,
+    "mean_seconds": 1.814183987492773,
+    "median_seconds": 1.5179653000086546,
+    "sum_inference_seconds": 43.54041569982655,
+    "peak_vram_mib": 26166.52734375,
+    "claim_flags": {
+      "operator": 1
+    },
+    "json_error_types": {
+      "generation_limit_reached": 1
+    },
+    "fence_sensitivity": {
+      "extra_decided": 0,
+      "extra_correct": 0,
+      "accuracy": 0.6666666666666666
+    },
+    "model": "Qwen3.8-27B",
+    "condition": "both",
+    "provenance": {
+      "identity": {
+        "phase": "shopping",
+        "model": "Qwen/Qwen3.8-27B",
+        "revision": "04022f64f79dd60cc01a1916a0021683f6bf5a06",
+        "settings": {
+          "seed": 20261217,
+          "pilot_per_class": 4,
+          "max_per_class": 500,
+          "image_edge": 1024,
+          "near_duplicate_hamming": 4,
+          "max_new_tokens": 256,
+          "dtype": "bfloat16",
+          "conditions": [
+            "url",
+            "image",
+            "both",
+            "criteria"
+          ]
+        },
+        "prompts_sha256": "b14da95b5e7f948e6500aecb16d6800d90222fadc285f64d9fd2b8cb01b5b1a0",
+        "dataset_sha256": "38a5338bc810d768abcfcc0c565a3e946d6faac79ccee9224be37aa90779e321"
+      },
+      "runtime": {
+        "engine": "llama.cpp",
+        "build": "b13406",
+        "backend": "Vulkan",
+        "model_repo": "ggml-org/Qwen3.8-27B-GGUF",
+        "quantization": "Q4_K_M",
+        "image_projector": "BF16",
+        "context_size": 4096,
+        "device": "Vulkan1",
+        "memory_measure": "device-wide NVML peak sampled every 100 ms"
+      }
+    },
+    "completed_session_wall_seconds": 189.7524094581604,
+    "run_wall_span_seconds": 189.7524094581604,
+    "unfinished_sessions": 0
+  },
+  {
+    "n": 24,
+    "completed": 24,
+    "counts": {
+      "legitimate": 14,
+      "phishing": 4,
+      "uncertain": 5,
+      "format_error": 1,
+      "runtime_error": 0,
+      "missing": 0
+    },
+    "all": {
+      "n": 24,
+      "accuracy": 0.6666666666666666,
+      "accuracy_ci95": [
+        0.4670631683813174,
+        0.8202780967270225
+      ],
+      "precision": 1.0,
+      "recall": 0.3333333333333333,
+      "f1": 0.5,
+      "fpr": 0.0,
+      "fnr": 0.16666666666666666,
+      "not_detected": 0.6666666666666666
+    },
+    "decided": {
+      "n": 18,
+      "accuracy": 0.8888888888888888,
+      "accuracy_ci95": [
+        0.672002348698212,
+        0.9689804773543876
+      ],
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "f1": 0.8,
+      "fpr": 0.0,
+      "fnr": 0.3333333333333333,
+      "not_detected": 0.3333333333333333
+    },
+    "matrix": {
+      "legitimate": {
+        "legitimate": 12,
+        "phishing": 0,
+        "uncertain": 0,
+        "format_error": 0,
+        "runtime_error": 0,
+        "missing": 0
+      },
+      "phishing": {
+        "legitimate": 2,
+        "phishing": 4,
+        "uncertain": 5,
+        "format_error": 1,
+        "runtime_error": 0,
+        "missing": 0
+      }
+    },
+    "uncertain_rate": 0.20833333333333334,
+    "format_error_rate": 0.041666666666666664,
+    "runtime_error_rate": 0.0,
+    "coverage": 0.75,
+    "inference_count": 24,
+    "mean_seconds": 1.8117871124971618,
+    "median_seconds": 1.434187099977862,
+    "sum_inference_seconds": 43.482890699931886,
+    "peak_vram_mib": 26166.52734375,
+    "claim_flags": {},
+    "json_error_types": {
+      "generation_limit_reached": 1
+    },
+    "fence_sensitivity": {
+      "extra_decided": 0,
+      "extra_correct": 0,
+      "accuracy": 0.6666666666666666
+    },
+    "model": "Qwen3.8-27B",
+    "condition": "criteria",
+    "provenance": {
+      "identity": {
+        "phase": "shopping",
+        "model": "Qwen/Qwen3.8-27B",
+        "revision": "04022f64f79dd60cc01a1916a0021683f6bf5a06",
+        "settings": {
+          "seed": 20261217,
+          "pilot_per_class": 4,
+          "max_per_class": 500,
+          "image_edge": 1024,
+          "near_duplicate_hamming": 4,
+          "max_new_tokens": 256,
+          "dtype": "bfloat16",
+          "conditions": [
+            "url",
+            "image",
+            "both",
+            "criteria"
+          ]
+        },
+        "prompts_sha256": "b14da95b5e7f948e6500aecb16d6800d90222fadc285f64d9fd2b8cb01b5b1a0",
+        "dataset_sha256": "38a5338bc810d768abcfcc0c565a3e946d6faac79ccee9224be37aa90779e321"
+      },
+      "runtime": {
+        "engine": "llama.cpp",
+        "build": "b13406",
+        "backend": "Vulkan",
+        "model_repo": "ggml-org/Qwen3.8-27B-GGUF",
+        "quantization": "Q4_K_M",
+        "image_projector": "BF16",
+        "context_size": 4096,
+        "device": "Vulkan1",
+        "memory_measure": "device-wide NVML peak sampled every 100 ms"
+      }
+    },
+    "completed_session_wall_seconds": 189.7524094581604,
+    "run_wall_span_seconds": 189.7524094581604,
+    "unfinished_sessions": 0
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "seed": 20261217,
+  "pilot_per_class": 4,
+  "max_per_class": 500,
+  "image_edge": 1024,
+  "near_duplicate_hamming": 4,
+  "max_new_tokens": 256,
+  "dtype": "bfloat16",
+  "conditions": ["url", "image", "both", "criteria"]
+}
